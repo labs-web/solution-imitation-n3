@@ -22,7 +22,7 @@ Ces fiches traduisent la [Carte d'Empathie](./empathie.md) en trois profils type
 - **Identité & Citation :** Sara Benjelloun, 24 ans, développeuse Full-Stack junior, lauréate promo 2025.
   - *"Je veux partager les erreurs que j'ai évitées en entreprise pour aider les apprenants."*
 - **Profil & Contexte Quotidien :**
-  - Travaille sous Laravel en ESN et dispose de peu de temps libre.
+  - Travaille sous Laravel en entreprise informatique et dispose de peu de temps libre.
   - Très active sur LinkedIn et soucieuse de sa réputation technique.
 - **Objectifs & Motivations Clés :**
   - Publier des retours techniques sans gérer d'hébergement ni de design.
