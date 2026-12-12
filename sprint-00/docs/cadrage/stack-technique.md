@@ -1,35 +1,11 @@
-# Stack Technique — Blog des Lauréats
+# Outils Techniques du Projet (Stack Technique)
 
-## 1. Présentation
+Voici chaque outil utilisé dans le projet et son rôle simple :
 
-Ce document présente les technologies utilisées
-pour développer le Blog des Lauréats.
-
-## 2. Technologies
-
-| Technologie | Version | Rôle |
-|---|---|---|
-| PHP | 8.5 | Langage serveur |
-| Laravel | 13 | Framework backend |
-| MySQL | 8.0 | Système de gestion de base de données |
-| Tailwind CSS | v4 | Framework CSS |
-| Preline UI | Version installée | Bibliothèque de composants UI |
-| Alpine.js | Version installée | Interactions côté client |
-| PHPUnit | 12 | Tests automatisés |
-
-Les versions exactes de Preline UI et Alpine.js
-sont celles déclarées dans le fichier package-lock.json.
-
-## 3. Organisation générale
-
-- PHP et Laravel : logique serveur.
-- MySQL : stockage des données.
-- Tailwind CSS : mise en forme des interfaces.
-- Preline UI : composants d'interface.
-- Alpine.js : interactions dynamiques.
-- PHPUnit : vérification du fonctionnement du code.
-
-## 4. Conclusion
-
-Cette stack constitue la base technique
-du développement du Blog des Lauréats.
+- **PHP 8.5 & Laravel 13 :** Le moteur côté serveur. Il reçoit les requêtes des utilisateurs, applique les règles du site et renvoie les pages HTML ou les réponses JSON.
+- **MySQL 8.0 :** La base de données. Elle sauvegarde les articles, les catégories, les tags et les comptes utilisateurs.
+- **Tailwind CSS v4 & Preline UI :** Le design du site. Ils permettent de mettre en page les écrans rapidement et de les adapter aux écrans d'ordinateur et de téléphone.
+- **Alpine.js :** Les petites interactions dans la page (menus, filtres, recherche rapide) sans recharger toute la page.
+- **Sécurité native Laravel & Sanctum :** La gestion de la connexion, des permissions (Policies, Gates, Enum `UserRole`) et des jetons d'API JSON.
+- **PHPUnit :** Les tests automatiques pour vérifier que le code fonctionne sans erreur.
+- **Git :** L'outil pour sauvegarder l'historique du code et travailler proprement par étapes.

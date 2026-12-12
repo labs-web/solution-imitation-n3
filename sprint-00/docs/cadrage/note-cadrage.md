@@ -1,34 +1,27 @@
-# Note de Cadrage du Projet : Blog des Lauréats
+# Note de Cadrage : Blog des Lauréats
 
-## 1. Contexte & Enjeux
-Les retours d'expérience des diplômés sont dispersés sur des messageries éphémères ou des réseaux généralistes.
-Le **Blog des Lauréats** centralise ces retours pour :
-- Permettre aux lauréats de publier leurs parcours et conseils techniques.
-- Offrir aux apprenants des ressources concrètes adaptées au marché local.
-- Valoriser l'insertion professionnelle des promotions de Solicode Tanger.
+## 1. Contexte et Objectif
+Les retours d'expérience des anciens apprenants sont dispersés sur plusieurs canaux.
+Le **Blog des Lauréats** centralise ces articles sur une plateforme Web simple pour :
+- Permettre aux lauréats de publier leurs parcours et conseils.
+- Offrir aux apprenants des ressources concrètes et utiles.
 
 ## 2. Objectifs SMART
-- **Spécifique :** Créer une plateforme web pour rédiger, modérer, publier et consulter des articles techniques. Les articles sont classés par catégories et tags.
-- **Mesurable :** Héberger au moins 50 articles au premier trimestre, temps de chargement sous 300 ms, interface responsive mobile/desktop.
-- **Atteignable :** Livraison itérative par sprints Dual-Track (S0 à S6) validés par tests automatisés PHPUnit.
-- **Réaliste :** Stack standardisée (PHP 8.5, Laravel 13, MySQL 8.0, Tailwind CSS, Preline UI, Alpine.js, Spatie RBAC, Sanctum).
-- **Temporellement défini :** Cadrage validé en Sprint 0, livraison fonctionnelle progressive sur S1 à S6, recette globale en clôture.
+- **Spécifique :** Créer une application Web pour rédiger, modérer et lire des articles classés par catégories et tags.
+- **Mesurable :** Publier au moins 50 articles au premier trimestre avec un affichage rapide sur ordinateur et mobile.
+- **Atteignable :** Avancer étape par étape (S0 à S6) avec des tests automatiques.
+- **Réaliste :** Utiliser la stack du projet (PHP 8.5, Laravel 13, MySQL 8.0, Tailwind CSS v4, Preline UI, Alpine.js, sécurité native Laravel, Sanctum, PHPUnit).
+- **Temporel :** Cadrer le projet en Sprint 0, puis livrer les fonctionnalités sur les sessions suivantes.
 
-## 3. Matrice de Périmètre (In-Scope vs Out-of-Scope)
+## 3. Périmètre (In-Scope / Out-of-Scope)
 
-### In-Scope (Périmètre Actif)
-- **Consultation publique :** Page d'accueil avec carrousel et lecture d'article. Filtrage par catégories et tags, recherche SPA Alpine.js et annuaire des lauréats.
-- **Espace auteur (Lauréats) :** Authentification sécurisée et profil lauréat (bio, LinkedIn, GitHub). CRUD articles avec `FormRequest` et cycle éditorial (`draft`, `review`, `published`, `archived`).
-- **Administration & Modération :** Tableau de bord, validation ou renvoi d'articles avec motif. CRUD catégories et tags, avec contrôle d'accès Spatie RBAC et Policies/Gates.
-- **API RESTful & Qualité :** Endpoints JSON `/api/v1/*` avec Laravel Sanctum et API Resources. Suite de tests unitaires et feature PHPUnit (TDD).
+### In-Scope (Inclus dans le projet)
+- **Visiteurs et apprenants :** Page d'accueil, lecture d'articles, filtrage par catégories et tags, recherche rapide, liste des lauréats.
+- **Auteurs (Lauréats) :** Connexion sécurisée, profil personnel et gestion de leurs articles (`brouillon`, `en attente`, `publié`).
+- **Administration :** Modération des articles, gestion des catégories et des tags (avec les rôles natifs Laravel).
+- **API et Qualité :** Endpoints JSON sécurisés (Sanctum) et tests automatiques PHPUnit.
 
 ### Out-of-Scope (Exclu dans cette version)
-- Application mobile native Android (Kotlin / Jetpack Compose) et packaging NativePHP.
-- Messagerie instantanée en direct entre usagers.
-- Système de paiements, dons ou abonnements.
-- Importation automatique depuis Medium ou WordPress.
-
-## 4. Contraintes Techniques & Réglementaires
-- **Architecture :** Patron MVC en couches découplées (Contrôleur mince, FormRequest, Service métier, Modèle Eloquent).
-- **Sécurité & RGPD :** Protection CSRF, échappement XSS Blade, hachage Bcrypt, consentement utilisateur et droit de suppression.
-- **Accessibilité :** Contraste WCAG AA, HTML5 sémantique et ergonomie mobile-first.
+- Application mobile native Android.
+- Messagerie instantanée entre utilisateurs.
+- Paiements ou abonnements en ligne.
