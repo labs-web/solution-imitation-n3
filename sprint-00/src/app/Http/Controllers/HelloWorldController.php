@@ -10,25 +10,20 @@ class HelloWorldController extends Controller
 {
     public function index(): View
     {
-        $mysqlStatus = [
-            'connected' => false,
-            'version' => null,
-            'database' => config('database.connections.mysql.database'),
-            'error' => null,
-        ];
+        $mysqlConnected = false;
 
         try {
-            $result = DB::connection('mysql')->selectOne('SELECT VERSION() AS version');
-            $mysqlStatus['connected'] = true;
-            $mysqlStatus['version'] = $result?->version ?? 'MySQL';
-        } catch (Throwable $exception) {
-            $mysqlStatus['error'] = $exception->getMessage();
+            DB::connection()->getPdo();
+            $mysqlConnected = true;
+        } catch (Throwable) {
+            $mysqlConnected = false;
         }
 
         return view('hello', [
             'phpVersion' => PHP_VERSION,
             'laravelVersion' => app()->version(),
-            'mysqlStatus' => $mysqlStatus,
+            'mysqlConnected' => $mysqlConnected,
+            'databaseName' => config('database.connections.mysql.database'),
         ]);
     }
 }

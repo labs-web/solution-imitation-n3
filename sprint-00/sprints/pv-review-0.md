@@ -19,7 +19,7 @@ La démonstration porte sur le prototype [maquettes/index.html](../docs/concepti
 - **Qualité documentaire :** Encodage UTF-8 sans BOM, zéro tableau Markdown, zéro case à cocher et liens relatifs valides.
 - **Compacité :** Chaque document d'ingénierie respecte la limite de 150 lignes.
 - **Maquette & UI Kit :** Charte Tailwind CSS / Preline UI respectée et validée sur mobile et desktop.
-- **Socle technique & Hello World :** Laravel 13.46.0 sous PHP 8.5, MySQL 8.0, Vite (Tailwind v4 + Preline UI + Alpine.js) et page Hello World validés (`php artisan test` : `2 passed, 6 assertions`).
+- **Socle technique & Hello World :** Laravel 13.46.0 sous PHP 8.5, MySQL 8.0, Vite (Tailwind CSS) et page Hello World validés (`php artisan test` : `2 passed, 6 assertions`).
 
 ## 4. Bilan du Périmètre Sprint 0
 - **Cadrage & Stack :** `note-cadrage.md` et `stack-technique.md` — **Accepté**.

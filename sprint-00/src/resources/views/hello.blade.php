@@ -38,12 +38,12 @@
 
                 <div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
                     <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Base de données MySQL</p>
-                    @if($mysqlStatus['connected'])
-                        <p class="mt-1 text-lg font-bold text-emerald-700">Connecté ({{ $mysqlStatus['version'] }})</p>
-                        <p class="mt-1 text-xs text-slate-600">Base : {{ $mysqlStatus['database'] }}</p>
+                    @if($mysqlConnected)
+                        <p class="mt-1 text-lg font-bold text-emerald-700">Connecté</p>
+                        <p class="mt-1 text-xs text-slate-600">Base : {{ $databaseName }}</p>
                     @else
-                        <p class="mt-1 text-lg font-bold text-amber-700">En attente d'identifiants</p>
-                        <p class="mt-1 text-xs text-slate-600">Base cible : {{ $mysqlStatus['database'] }}</p>
+                        <p class="mt-1 text-lg font-bold text-amber-700">Non connecté</p>
+                        <p class="mt-1 text-xs text-slate-600">Base cible : {{ $databaseName }}</p>
                     @endif
                 </div>
             </div>
