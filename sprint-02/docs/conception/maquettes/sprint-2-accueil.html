@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maquette Sprint 2 — Accueil Carrousel &amp; Filtres Catégories</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex flex-col"
+  x-data="{
+    slide: 0,
+    activeCategory: 'all',
+    featured: [
+      { id: 1, title: 'Comment réussir son premier test technique Laravel en ESN', category: 'Entretiens', slug: 'entretiens', color: 'sky', author: 'Sara Benjelloun', excerpt: 'Retour concret sur les épreuves techniques rencontrées en recrutement.' },
+      { id: 2, title: 'Architecture 2 couches sous Laravel 13', category: 'Architecture', slug: 'architecture', color: 'amber', author: 'Yassine Chami', excerpt: 'Sortir la logique métier des contrôleurs HTTP pour tester facilement avec PHPUnit.' },
+      { id: 3, title: 'Préparer son stage de fin de formation : les 5 erreurs', category: 'Carrière', slug: 'carriere', color: 'emerald', author: 'Amina El Idrissi', excerpt: 'Conseils terrain pour décrocher un stage solide dès le premier entretien.' }
+    ],
+    categories: [
+      { name: 'Laravel', slug: 'laravel', count: 1 },
+      { name: 'Entretiens', slug: 'entretiens', count: 1 },
+      { name: 'Architecture', slug: 'architecture', count: 2 },
+      { name: 'Carrière', slug: 'carriere', count: 1 },
+      { name: 'DevOps', slug: 'devops', count: 0 }
+    ],
+    articles: [
+      { id: 1, title: 'Comment réussir son premier test technique Laravel en ESN', slug: 'entretiens', category: 'Entretiens', author: 'Sara Benjelloun', time: 5 },
+      { id: 2, title: 'Architecture 2 couches sous Laravel 13', slug: 'architecture', category: 'Architecture', author: 'Yassine Chami', time: 6 },
+      { id: 3, title: 'Préparer son stage de fin de formation : les 5 erreurs', slug: 'carriere', category: 'Carrière', author: 'Amina El Idrissi', time: 4 },
+      { id: 4, title: 'Pourquoi MySQL reste indispensable dans nos projets web', slug: 'architecture', category: 'Architecture', author: 'Omar Tazi', time: 4 },
+      { id: 5, title: 'Construire une interface claire avec Tailwind CSS et Preline UI', slug: 'laravel', category: 'Laravel', author: 'Salma Berrada', time: 3 }
+    ],
+    get filteredArticles() {
+      if (this.activeCategory === 'all') return this.articles;
+      return this.articles.filter(a => a.slug === this.activeCategory);
+    }
+  }">
+
+  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 font-bold text-slate-900">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-indigo-600 text-white text-sm font-extrabold">BL</span>
+        <span>Blog des Lauréats</span>
+      </a>
+      <div class="flex items-center gap-4 text-sm font-medium">
+        <a href="sprint-2-accueil.html" class="text-indigo-600 font-semibold">Accueil</a>
+        <a href="admin/categories.html" class="text-slate-600 hover:text-indigo-600">Admin Catégories</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+    <!-- Carrousel des 3 derniers articles -->
+    <section aria-label="Articles mis en avant" class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+      <div class="flex items-center justify-between mb-4">
+        <span class="text-xs font-semibold uppercase tracking-wider text-indigo-600">À la une — 3 derniers articles</span>
+        <div class="flex items-center gap-2">
+          <button type="button" @click="slide = (slide + featured.length - 1) % featured.length" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold hover:bg-slate-50">Précédent</button>
+          <button type="button" @click="slide = (slide + 1) % featured.length" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold hover:bg-slate-50">Suivant</button>
+        </div>
+      </div>
+
+      <div class="bg-gradient-to-br from-indigo-50 to-white border border-indigo-100 rounded-xl p-6">
+        <span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-600 text-white" x-text="featured[slide].category"></span>
+        <h1 class="mt-3 text-2xl sm:text-3xl font-extrabold text-slate-900" x-text="featured[slide].title"></h1>
+        <p class="mt-2 text-sm text-slate-600" x-text="featured[slide].excerpt"></p>
+        <p class="mt-4 text-xs text-slate-500">Par <span class="font-semibold text-slate-900" x-text="featured[slide].author"></span></p>
+      </div>
+    </section>
+
+    <!-- Barre de filtres catégories -->
+    <section>
+      <div class="flex flex-wrap items-center gap-2 mb-6">
+        <button type="button" @click="activeCategory = 'all'"
+          :class="activeCategory === 'all' ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'"
+          class="px-3.5 py-1.5 rounded-full text-xs font-semibold border transition">
+          Tous
+        </button>
+        <template x-for="cat in categories" :key="cat.slug">
+          <button type="button" @click="activeCategory = cat.slug"
+            :class="activeCategory === cat.slug ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'"
+            class="px-3.5 py-1.5 rounded-full text-xs font-semibold border transition">
+            <span x-text="cat.name"></span> (<span x-text="cat.count"></span>)
+          </button>
+        </template>
+      </div>
+
+      <!-- État vide -->
+      <div x-show="filteredArticles.length === 0" class="bg-white border border-slate-200 rounded-xl p-10 text-center space-y-3">
+        <p class="text-slate-700 font-medium">Aucun article publié dans cette catégorie pour le moment.</p>
+        <button type="button" @click="activeCategory = 'all'" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700">
+          Voir tous les articles
+        </button>
+      </div>
+
+      <!-- Grille articles -->
+      <div x-show="filteredArticles.length > 0" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <template x-for="art in filteredArticles" :key="art.id">
+          <article class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs text-slate-500">
+                <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold" x-text="art.category"></span>
+                <span x-text="art.time + ' min'"></span>
+              </div>
+              <h3 class="mt-3 text-lg font-bold text-slate-900" x-text="art.title"></h3>
+            </div>
+            <p class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">Par <span class="font-semibold text-slate-800" x-text="art.author"></span></p>
+          </article>
+        </template>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

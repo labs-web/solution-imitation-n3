@@ -1,0 +1,42 @@
+<?php
+
+use App\Http\Controllers\Admin\CategoryController as AdminCategoryController;
+use App\Http\Controllers\ArticleController;
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\Dashboard\ArticleController as DashboardArticleController;
+use App\Http\Controllers\HelloWorldController;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\LaureateController;
+use App\Http\Controllers\ProfileController;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/articles/{id}', [ArticleController::class, 'show'])
+    ->whereNumber('id')
+    ->name('articles.show');
+Route::get('/laureats', [LaureateController::class, 'index'])->name('laureates.index');
+Route::get('/laureats/{id}', [LaureateController::class, 'show'])
+    ->whereNumber('id')
+    ->name('laureates.show');
+Route::get('/hello', [HelloWorldController::class, 'index'])->name('hello');
+
+Route::middleware('guest')->group(function (): void {
+    Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
+    Route::post('/login', [AuthController::class, 'login'])->name('login.attempt');
+    Route::get('/register', [AuthController::class, 'showRegister'])->name('register');
+    Route::post('/register', [AuthController::class, 'register'])->name('register.store');
+});
+
+Route::middleware('auth')->group(function (): void {
+    Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
+    Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
+    Route::put('/profile', [ProfileController::class, 'update'])->name('profile.update');
+
+    Route::prefix('dashboard')->name('dashboard.')->group(function (): void {
+        Route::resource('articles', DashboardArticleController::class)->except(['show']);
+    });
+
+    Route::prefix('admin')->name('admin.')->group(function (): void {
+        Route::resource('categories', AdminCategoryController::class)->except(['show']);
+    });
+});

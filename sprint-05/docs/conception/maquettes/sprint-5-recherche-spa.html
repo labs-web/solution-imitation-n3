@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maquette Sprint 5 — Recherche SPA Alpine.js</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen"
+  x-data="{
+    q: '',
+    category: 'all',
+    items: [
+      { id: 1, title: 'Réussir son test technique Laravel', category: 'entretiens', label: 'Entretiens', time: 5 },
+      { id: 2, title: 'Architecture 2 couches sous Laravel 13', category: 'architecture', label: 'Architecture', time: 6 },
+      { id: 3, title: 'Interface claire avec Tailwind et Preline UI', category: 'laravel', label: 'Laravel', time: 3 }
+    ],
+    get filtered() {
+      return this.items.filter(i => {
+        const matchCat = this.category === 'all' || i.category === this.category;
+        const matchText = !this.q.trim() || i.title.toLowerCase().includes(this.q.toLowerCase());
+        return matchCat && matchText;
+      });
+    }
+  }">
+  <main class="max-w-5xl mx-auto px-4 py-10 space-y-6">
+    <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <h1 class="text-xl font-bold">Recherche Instantanée SPA (Maquette S5)</h1>
+        <span class="text-xs font-semibold text-indigo-700 bg-indigo-50 px-3 py-1 rounded-full" x-text="filtered.length + ' résultat(s)'"></span>
+      </div>
+      <input type="search" x-model="q" placeholder="Rechercher un article (ex: Laravel, Architecture)..."
+        class="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm">
+      <div class="flex flex-wrap gap-2">
+        <button type="button" @click="category = 'all'" :class="category === 'all' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'" class="px-3 py-1 rounded-full text-xs font-semibold">Tous</button>
+        <button type="button" @click="category = 'laravel'" :class="category === 'laravel' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'" class="px-3 py-1 rounded-full text-xs font-semibold">Laravel</button>
+        <button type="button" @click="category = 'architecture'" :class="category === 'architecture' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'" class="px-3 py-1 rounded-full text-xs font-semibold">Architecture</button>
+        <button type="button" @click="category = 'entretiens'" :class="category === 'entretiens' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'" class="px-3 py-1 rounded-full text-xs font-semibold">Entretiens</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <template x-for="art in filtered" :key="art.id">
+        <article class="bg-white border border-slate-200 rounded-xl p-5 space-y-2">
+          <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700" x-text="art.label"></span>
+          <h2 class="font-bold text-slate-900" x-text="art.title"></h2>
+          <p class="text-xs text-slate-500" x-text="art.time + ' min'"></p>
+        </article>
+      </template>
+    </div>
+  </main>
+</body>
+</html>

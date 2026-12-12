@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maquette Sprint 3 — Auth, Profil &amp; Annuaire Lauréats</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen"
+  x-data="{
+    tab: 'login',
+    saved: false,
+    profile: { name: 'Sara Benjelloun', promotion: 'Promo 2025', bio: 'Développeuse Full-Stack Laravel à Tanger.', linkedin: 'https://linkedin.com/in/sara', github: 'https://github.com/sara' }
+  }">
+
+  <header class="border-b border-slate-200 bg-white">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <span class="font-bold text-slate-900">Blog des Lauréats — Maquette S3</span>
+      <div class="flex gap-2 text-xs font-semibold">
+        <button type="button" @click="tab = 'login'" :class="tab === 'login' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'" class="px-3 py-1.5 rounded-lg">Connexion</button>
+        <button type="button" @click="tab = 'profile'" :class="tab === 'profile' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'" class="px-3 py-1.5 rounded-lg">Mon Profil</button>
+        <button type="button" @click="tab = 'directory'" :class="tab === 'directory' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700'" class="px-3 py-1.5 rounded-lg">Annuaire</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 py-10">
+    <!-- Onglet Connexion -->
+    <section x-show="tab === 'login'" class="max-w-md mx-auto bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-4">
+      <h1 class="text-xl font-bold">Connexion Lauréat</h1>
+      <div>
+        <label class="block text-xs font-semibold text-slate-700 mb-1">Email</label>
+        <input type="email" value="sara@solicode.ma" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+      </div>
+      <div>
+        <label class="block text-xs font-semibold text-slate-700 mb-1">Mot de passe</label>
+        <input type="password" value="password" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+      </div>
+      <button type="button" @click="tab = 'profile'" class="w-full py-2.5 rounded-lg bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700">Se connecter</button>
+    </section>
+
+    <!-- Onglet Profil -->
+    <section x-show="tab === 'profile'" class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="text-xl font-bold">Éditer mon profil lauréat</h2>
+        <span x-show="saved" class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Profil mis à jour</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1">Nom complet</label>
+          <input type="text" x-model="profile.name" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Promotion</label>
+          <input type="text" x-model="profile.promotion" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">LinkedIn</label>
+          <input type="url" x-model="profile.linkedin" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">GitHub</label>
+          <input type="url" x-model="profile.github" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+        </div>
+      </div>
+      <div>
+        <label class="block text-xs font-semibold mb-1">Biographie</label>
+        <textarea x-model="profile.bio" rows="3" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"></textarea>
+      </div>
+      <button type="button" @click="saved = true" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-sm font-semibold">Enregistrer</button>
+    </section>
+
+    <!-- Onglet Annuaire -->
+    <section x-show="tab === 'directory'" class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+      <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-2">
+        <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700" x-text="profile.promotion"></span>
+        <h3 class="text-lg font-bold" x-text="profile.name"></h3>
+        <p class="text-sm text-slate-600" x-text="profile.bio"></p>
+        <div class="pt-2 flex gap-3 text-xs font-semibold text-indigo-600">
+          <a href="#" x-text="'LinkedIn'"></a>
+          <a href="#" x-text="'GitHub'"></a>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maquette Sprint 4 — Modération Éditoriale (/admin/moderation)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen"
+  x-data="{
+    flash: null,
+    reason: '',
+    queue: [
+      { id: 2, title: 'Tests PHPUnit avec RefreshDatabase', author: 'Sara Benjelloun', status: 'review' },
+      { id: 4, title: 'Sécuriser ses FormRequests Laravel 13', author: 'Yassine Chami', status: 'review' }
+    ],
+    publish(item) {
+      this.queue = this.queue.filter(q => q.id !== item.id);
+      this.flash = 'Article publié : ' + item.title;
+    },
+    reject(item) {
+      if (!this.reason.trim()) {
+        this.flash = 'Veuillez saisir un motif de renvoi.';
+        return;
+      }
+      this.queue = this.queue.filter(q => q.id !== item.id);
+      this.flash = 'Article renvoyé en brouillon avec motif : ' + this.reason;
+      this.reason = '';
+    }
+  }">
+  <main class="max-w-5xl mx-auto px-4 py-10 space-y-6">
+    <h1 class="text-2xl font-bold">File de Modération Éditoriale (/admin/moderation)</h1>
+
+    <div x-show="flash" class="rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-medium text-indigo-900" x-text="flash"></div>
+
+    <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+      <label class="block text-xs font-semibold text-slate-700">Motif (obligatoire en cas de renvoi)</label>
+      <input type="text" x-model="reason" placeholder="Ex: Merci d'ajouter les tests PHPUnit." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-2xl divide-y divide-slate-100">
+      <template x-for="item in queue" :key="item.id">
+        <div class="p-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-700">En relecture</span>
+            <h2 class="mt-2 font-bold" x-text="item.title"></h2>
+            <p class="text-xs text-slate-500" x-text="'Par ' + item.author"></p>
+          </div>
+          <div class="flex gap-2">
+            <button type="button" @click="publish(item)" class="px-3.5 py-2 rounded-lg bg-emerald-600 text-white text-xs font-semibold">Publier</button>
+            <button type="button" @click="reject(item)" class="px-3.5 py-2 rounded-lg border border-red-200 text-red-700 text-xs font-semibold">Renvoyer en brouillon</button>
+          </div>
+        </div>
+      </template>
+    </div>
+  </main>
+</body>
+</html>

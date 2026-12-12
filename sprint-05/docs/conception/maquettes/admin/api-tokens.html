@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maquette Sprint 5 — Jetons API Sanctum</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen"
+  x-data="{
+    tokenName: '',
+    newSecret: null,
+    tokens: [
+      { id: 1, name: 'Client Postman Local', created: '09/12/2026' }
+    ],
+    createToken() {
+      if (!this.tokenName.trim()) return;
+      this.tokens.push({ id: Date.now(), name: this.tokenName, created: '09/12/2026' });
+      this.newSecret = '1|sanctum_demo_secret_token_a_copier';
+      this.tokenName = '';
+    },
+    revoke(id) {
+      this.tokens = this.tokens.filter(t => t.id !== id);
+    }
+  }">
+  <main class="max-w-3xl mx-auto px-4 py-10 space-y-6">
+    <h1 class="text-2xl font-bold">Mes Jetons d'API Sanctum (Maquette S5)</h1>
+
+    <div x-show="newSecret" class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-sm text-emerald-900 space-y-1">
+      <p class="font-semibold">Copiez votre jeton maintenant (affiché une seule fois) :</p>
+      <code class="block bg-white px-3 py-1.5 rounded border border-emerald-200 text-xs" x-text="newSecret"></code>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-2xl p-6 flex gap-3">
+      <input type="text" x-model="tokenName" placeholder="Nom du jeton (ex: Application Mobile)" class="flex-1 rounded-lg border border-slate-300 px-3 py-2 text-sm">
+      <button type="button" @click="createToken()" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-sm font-semibold">Générer un jeton</button>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-2xl divide-y divide-slate-100">
+      <template x-for="tok in tokens" :key="tok.id">
+        <div class="p-5 flex items-center justify-between">
+          <div>
+            <p class="font-bold text-sm" x-text="tok.name"></p>
+            <p class="text-xs text-slate-500" x-text="'Créé le ' + tok.created"></p>
+          </div>
+          <button type="button" @click="revoke(tok.id)" class="px-3 py-1.5 rounded-lg border border-red-200 text-red-700 text-xs font-semibold">Révoquer</button>
+        </div>
+      </template>
+    </div>
+  </main>
+</body>
+</html>

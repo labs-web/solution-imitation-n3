@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maquette Sprint 6 — Gestion des Rôles RBAC (/admin/users)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen"
+  x-data="{
+    flash: null,
+    users: [
+      { id: 1, name: 'Karim Mansouri', email: 'karim@solicode.ma', role: 'admin' },
+      { id: 2, name: 'Sara Benjelloun', email: 'sara@solicode.ma', role: 'laureate' },
+      { id: 3, name: 'Youssef Alami', email: 'nouveau@solicode.ma', role: 'student' }
+    ],
+    saveRole(user) {
+      this.flash = 'Rôle mis à jour pour ' + user.name + ' : ' + user.role;
+    }
+  }">
+  <main class="max-w-4xl mx-auto px-4 py-10 space-y-6">
+    <h1 class="text-2xl font-bold">Administration des Rôles RBAC (/admin/users)</h1>
+
+    <div x-show="flash" class="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800" x-text="flash"></div>
+
+    <div class="bg-white border border-slate-200 rounded-2xl divide-y divide-slate-100">
+      <template x-for="u in users" :key="u.id">
+        <div class="p-5 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <p class="font-bold text-slate-900" x-text="u.name"></p>
+            <p class="text-xs text-slate-500" x-text="u.email"></p>
+          </div>
+          <div class="flex items-center gap-2">
+            <select x-model="u.role" class="rounded-lg border border-slate-300 px-3 py-1.5 text-sm">
+              <option value="admin">admin</option>
+              <option value="moderator">moderator</option>
+              <option value="laureate">laureate</option>
+              <option value="student">student</option>
+            </select>
+            <button type="button" @click="saveRole(u)" class="px-3.5 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-semibold">Enregistrer</button>
+          </div>
+        </div>
+      </template>
+    </div>
+  </main>
+</body>
+</html>

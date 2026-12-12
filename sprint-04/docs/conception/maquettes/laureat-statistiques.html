@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maquette Sprint 4 — Tableau de Bord &amp; Statistiques Auteur</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen"
+  x-data="{
+    articles: [
+      { id: 1, title: 'Architecture 2 couches Laravel 13', status: 'published', views: 142, reason: null },
+      { id: 2, title: 'Tests PHPUnit avec RefreshDatabase', status: 'review', views: 0, reason: null },
+      { id: 3, title: 'Déploiement Nginx et PHP 8.5', status: 'draft', views: 0, reason: 'Ajoutez un exemple de fichier nginx.conf avant publication.' }
+    ],
+    submitForReview(art) {
+      art.status = 'review';
+      art.reason = null;
+    }
+  }">
+  <main class="max-w-5xl mx-auto px-4 py-10 space-y-6">
+    <h1 class="text-2xl font-bold">Mes Articles &amp; Statistiques (Maquette S4)</h1>
+
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <div class="bg-white border border-slate-200 rounded-xl p-4">
+        <p class="text-xs text-slate-500 font-semibold">Total vues</p>
+        <p class="text-2xl font-extrabold text-indigo-600">142</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-xl p-4">
+        <p class="text-xs text-slate-500 font-semibold">Articles publiés</p>
+        <p class="text-2xl font-extrabold text-emerald-600" x-text="articles.filter(a => a.status === 'published').length"></p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-xl p-4">
+        <p class="text-xs text-slate-500 font-semibold">En attente de relecture</p>
+        <p class="text-2xl font-extrabold text-amber-600" x-text="articles.filter(a => a.status === 'review').length"></p>
+      </div>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-2xl divide-y divide-slate-100">
+      <template x-for="art in articles" :key="art.id">
+        <div class="p-6 flex flex-wrap items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2 text-xs font-semibold">
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700" x-text="art.status"></span>
+              <span class="text-slate-500" x-text="art.views + ' vue(s)'"></span>
+            </div>
+            <h2 class="font-bold text-slate-900" x-text="art.title"></h2>
+            <p x-show="art.reason" class="text-xs text-red-700 bg-red-50 px-2.5 py-1 rounded" x-text="'Motif : ' + art.reason"></p>
+          </div>
+          <button x-show="art.status === 'draft'" type="button" @click="submitForReview(art)"
+            class="px-3.5 py-2 rounded-lg bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700">
+            Soumettre à relecture
+          </button>
+        </div>
+      </template>
+    </div>
+  </main>
+</body>
+</html>
