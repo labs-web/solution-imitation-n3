@@ -1,19 +1,22 @@
-# ADR-01 : Architecture en Deux Couches (Contrôleur Mince -> Service -> Eloquent)
+# ADR-01 : Organisation en 2 parties (Contrôleur léger -> Service)
 
 - **Statut :** Accepté
 - **Date :** 2026-12-09
-- **Contexte :** Le Sprint 1 implémente la page d'accueil publique et la consultation d'un article connecté à MySQL (`US-01`). Sans séparation claire, la logique de requête et d'erreur 404 finit dans le contrôleur.
+
+## Contexte
+Pendant le Sprint 1, le site doit afficher la liste des articles sur la page d'accueil et ouvrir un article complet (`US-01`). Si l'on met les requêtes vers la base de données directement dans le contrôleur, le fichier devient vite long et difficile à lire.
 
 ## Décision
-Nous adoptons une **architecture pragmatique en 2 couches** sous **Laravel 13** :
-- `HomeController` et `ArticleController` restent strictement minces et reçoivent `ArticleService` par injection de dépendances dans leur constructeur.
-- `ArticleService` porte la logique métier (temps de lecture, rejet si absent ou non publié) et appelle directement `Article::query()->published()->...`.
-- Nous n'ajoutons pas d'interfaces `Contracts/` ni de classes `Repositories/`, car les apprenants travaillent exclusivement sur MySQL 8.0 avec Eloquent sans besoin de changer de source de données.
+Nous organisons le code en **2 parties simples** :
+- Le **Contrôleur** reste léger : il reçoit la demande du navigateur et appelle le Service, puis affiche la page.
+- Le **Service** (`ArticleService`) s'occupe de chercher les articles publiés dans la base de données et de gérer le cas où l'article n'existe pas.
+
+Nous n'ajoutons pas de couches supplémentaires inutiles pour garder le projet simple à comprendre et à maintenir.
 
 ## Conséquences
 - **Avantages :**
-  - Contrôleurs lisibles de moins de 25 lignes sans logique SQL.
-  - Code simple, direct et adapté aux épreuves de Live Coding de 40 minutes.
-  - Tests TDD réalistes exécutés sur MySQL de test (`RefreshDatabase`) validant le vrai SQL.
-- **Compromis :**
-  - Couplage assumé du Service avec l'ORM Eloquent et MySQL 8.0.
+  - Les contrôleurs restent courts et faciles à lire.
+  - La logique de recherche des articles est rangée au même endroit dans le Service.
+  - Les tests sont plus simples à écrire.
+- **Limites :**
+  - Le Service est lié directement à la base de données MySQL du projet, ce qui suffit largement pour nos besoins.
