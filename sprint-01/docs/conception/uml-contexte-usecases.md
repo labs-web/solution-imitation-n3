@@ -6,11 +6,10 @@ Ce document modélise les frontières du **Blog des Lauréats** et ses cas d'uti
 
 ```mermaid
 flowchart LR
-    VIS["Visiteur / Apprenant (Youssef)"] -->|"Consulte articles et profils"| SYS["Blog des Lauréats (Laravel 13)"]
+    VIS["Visiteur / Apprenant (Youssef)"] -->|"Consulte articles et profils"| SYS["Blog des Lauréats (Laravel)"]
     AUT["Lauréat Auteur (Sara)"] -->|"Rédige et soumet des articles"| SYS
     MOD["Modérateur / Admin (Karim)"] -->|"Valide, modère et administre"| SYS
-    SYS -->|"Persiste et lit les données"| DB[("MySQL 8.0")]
-    SYS -->|"Expose les flux JSON"| API["Clients API / SPA Alpine.js"]
+    SYS -->|"Persiste et lit les données"| DB[("MySQL")]
 ```
 
 ## 2. Diagramme de Cas d'Utilisation Macro
