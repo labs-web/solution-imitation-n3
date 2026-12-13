@@ -1,4 +1,3 @@
-
 # Sprint 0 — Cadrage et Maquette de la Page d'Accueil
 
 ## 1. Informations générales
@@ -19,80 +18,51 @@ Le travail consiste à :
 - Définir les fonctionnalités du projet.
 - Préparer la conception de l'application.
 - Créer une maquette de la page d'accueil.
-- Préparer l'environnement technique.
+- Préparer l'environnement technique et une première page de test.
 
 ## 3. Travail à réaliser
 
 ### 3.1. Préparation du projet
 
-- Créer le dépôt Git.
-- Organiser les dossiers du projet.
-- Préparer la documentation initiale.
-- Identifier les technologies utilisées.
+- Créer le dépôt Git et organiser les dossiers du projet.
+- Préparer la présentation du projet et les outils utilisés.
 
-### 3.2. Étude des utilisateurs
+### 3.2. Étude des utilisateurs et fonctionnalités
 
-- Identifier les utilisateurs du Blog.
-- Comprendre leurs besoins.
-- Préparer leurs fiches de présentation.
+- Identifier les utilisateurs du Blog et comprendre leurs besoins.
+- Décrire les fonctionnalités principales et organiser le Product Backlog.
 
-### 3.3. Préparation des fonctionnalités
+### 3.3. Conception de l'interface
 
-- Identifier les fonctionnalités principales.
-- Décrire les besoins des utilisateurs.
-- Organiser la liste des fonctionnalités.
+- Définir les éléments visuels et le parcours utilisateur.
+- Créer une maquette de la page d'accueil adaptée aux différents écrans.
 
-### 3.4. Conception de l'interface
+### 3.4. Préparation technique
 
-- Définir les éléments de l'interface.
-- Préparer le parcours utilisateur.
-- Créer une maquette de la page d'accueil.
-- Adapter la maquette aux différents écrans.
-
-### 3.5. Préparation technique
-
-- Installer Laravel 13.
-- Configurer MySQL 8.0.
-- Préparer Tailwind CSS v4 et Alpine.js.
-- Créer une première page Hello World.
-- Vérifier son fonctionnement avec PHPUnit.
+- Installer le framework Web et configurer la base de données.
+- Créer une première page de test et vérifier son fonctionnement avec un test automatique.
 
 ## 4. Productions attendues
 
 ### Documentation
 
-- `docs/cadrage/note-cadrage.md`
-- `docs/cadrage/stack-technique.md`
-- `docs/analyse/empathie.md`
-- `docs/analyse/personas.md`
-- `docs/produit/vision-produit.md`
-- `scrum/product-backlog.md`
-- `docs/conception/user-flow.md`
-- `docs/conception/ui-kit.md`
-
-### Maquette
-
-- `docs/conception/maquettes-sprint-1.md`
-- `docs/conception/maquettes/index.html`
+- Fiche du Sprint 0 (`sprints/sprint-0.md`)
+- Documentation de cadrage, d'analyse des utilisateurs et Product Backlog
+- Documentation de conception et maquette de la page d'accueil
 
 ### Application
 
-- `src/app/Http/Controllers/HelloWorldController.php`
-- `src/routes/web.php`
-- `src/resources/views/hello.blade.php`
-- `src/tests/Feature/HelloWorldTest.php`
+- Environnement technique prêt avec base de données connectée
+- Première page de test fonctionnelle et test automatique au vert
 
 ## 5. Vérification du travail
 
 À la fin de cette période, vérifier que :
 
-- Le dépôt Git est organisé.
-- La documentation du projet est disponible.
-- Les besoins des utilisateurs sont identifiés.
-- Les fonctionnalités principales sont décrites.
-- La maquette de la page d'accueil fonctionne.
-- L'application Laravel affiche la page Hello World.
-- Les tests automatisés fonctionnent.
+- Le dépôt Git est organisé et la documentation de départ est disponible.
+- Les besoins des utilisateurs et les fonctionnalités principales sont décrits.
+- La maquette de la page d'accueil fonctionne sur ordinateur et mobile.
+- La première page de test et son test automatique fonctionnent sans erreur.
 
 ## 6. Bilan
 
