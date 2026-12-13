@@ -1,35 +1,101 @@
-# Feuille d'Engagement : Sprint 1 — Consultation Publique d'un Article
+# Sprint 1 — Création de la Page d'Accueil sous Laravel
 
-## 1. Fiche d'Identification du Sprint 1
-- **Sprint :** Sprint 1 — Socle Persistant & Consultation Publique d'un Article
-- **Timebox :** 10 jours ouvrés (80 heures indicatives)
-- **Sprint Goal :** Permettre aux visiteurs de consulter les articles publiés sous Laravel 13 connecté à MySQL, avec architecture en couches et gestion propre des erreurs 404.
-- **Équipe & Rôles :** Product Owner, Scrum Master et Lead Tech / Développeurs Laravel 13.
-- **Capacité :** 80 heures.
+## 1. Informations générales
 
-## 2. Périmètre Sélectionné (Sprint Backlog)
-- **US-01 — Lecture d'un article complet (2 Story Points) :**
-  - En tant que Youssef, je souhaite lire un article publié complet afin de comprendre ses détails techniques.
-  - **Critères d'acceptation :**
-    - La page affiche titre, auteur, date, temps de lecture et contenu complet.
-    - La page d'accueil liste les articles publiés du plus récent au plus ancien.
-    - Un identifiant inexistant ou non publié retourne une erreur HTTP 404 claire.
+- **Projet :** Blog des Lauréats
+- **Sprint :** S1
+- **Titre :** Création de la Page d'Accueil sous Laravel
+- **Durée prévue :** 10 jours ouvrés
+- **Date de début :**
+- **Date de fin :**
 
-## 3. Découpage en Tâches Techniques (Granularité <= 8h)
-- **T1.1 — Modélisation UML Contexte & Cas d'Utilisation (3h) :** Rédiger `docs/conception/uml-contexte-usecases.md`.
-- **T1.2 — Architecture en couches & ADR-01 (4h) :** Rédiger `docs/architecture/architecture-initiale.md` et `adr-01-consultation-article.md`.
-- **T1.3 — Migration MySQL, Modèle Article & Seeder (4h) :** Créer table `articles`, modèle `Article`, factory et seeder (6 articles).
-- **T1.4 — Couche Service Métier (`ArticleService`) (4h) :** Implémenter `ArticleService` communiquant directement avec le modèle `Article` (injection dans les contrôleurs).
-- **T1.5 — Contrôleurs minces, Vues Blade Preline UI & 404 (6h) :** Coder `HomeController`, `ArticleController`, `layouts/app`, `home`, `articles/show` et `errors/404`.
-- **T1.6 — Suite de Tests PHPUnit Unit & Feature (4h) :** Écrire et valider `ArticleServiceTest` et `ArticleConsultationTest` sur MySQL de test.
-- **T1.7 — Discovery Sprint 2, DoD, Review 1 & Rétrospective 1 (5h) :** Affiner S2, maquette S2, rapport DoD, PV Review 1 et Rétrospective 1.
+## 2. Objectif
 
-## 4. Definition of Done (DoD) du Sprint 1
-- Architecture en couches respectée (zéro requête SQL dans les contrôleurs).
-- Base MySQL migrée et seedée sans erreur (`blog_laureats` et `blog_laureats_test`).
-- 100% des tests PHPUnit (Unit et Feature) et `npm run build` passent sans erreur.
-- Rendu responsive vérifié sur mobile et desktop avec Tailwind CSS et Preline UI.
-- Erreur 404 personnalisée retournée pour tout article absent ou non publié.
+Permettre aux lecteurs de voir la liste des articles publiés sur la page d'accueil et de lire un article complet.
 
-## 5. Risques & Mitigation
-- **Risque d'oubli du filtre publié :** Centraliser le filtre dans le scope `Article::published()` et le couvrir par un test Feature 404.
+User Story sélectionnée (**US-01 — Lire un article, Epic 1, 2 pts**) :
+- *En tant que lecteur, je veux lire un article publié complet afin de découvrir les conseils d'un lauréat.*
+
+Le travail consiste à :
+- Dessiner le contexte et les cas d'utilisation de `US-01`.
+- Choisir l'architecture en 2 couches (Contrôleur et Service) et décrire la table `articles`.
+- Créer la base de données MySQL avec Eloquent, Factory et Seeder.
+- Développer `ArticleService`, les contrôleurs, les vues Blade et la page 404.
+- Écrire les tests automatiques PHPUnit et vérifier l'ergonomie.
+
+## 3. Travail à réaliser
+
+### 3.1. Planification et Issues GitHub
+
+- Découper `US-01` en tâches techniques.
+- Publier les tâches dans les Issues GitHub du dépôt.
+
+### 3.2. Conception et Architecture
+
+- Dessiner le diagramme de contexte et les cas d'utilisation en Mermaid.
+- Rédiger l'ADR-01 (architecture en 2 couches : Contrôleur ➔ Service ➔ Eloquent).
+- Modéliser la table `articles` (`erDiagram`) et le trajet HTTP 200 / 404 (`sequenceDiagram`).
+
+### 3.3. Base de données MySQL
+
+- Créer la migration `create_articles_table`.
+- Configurer le modèle `Article` (`#[Fillable]` et `casts`).
+- Créer `ArticleFactory` et `ArticleSeeder` et remplir la base.
+
+### 3.4. Application Laravel (Back-end et Front-end)
+
+- Créer `ArticleService` pour récupérer les articles publiés.
+- Créer `HomeController` et `ArticleController` sans requête SQL directe.
+- Déclarer les routes publiques dans `routes/web.php`.
+- Créer le layout `layouts/app.blade.php` et les vues `home.blade.php`, `articles/show.blade.php` et `errors/404.blade.php`.
+
+### 3.5. Tests, Ergonomie et Bilan
+
+- Écrire `ArticleServiceTest` et `ArticleConsultationTest` avec `RefreshDatabase`.
+- Mener les tests d'utilisabilité sur les pages publiques.
+- Rédiger le rapport de vérification (`rapport-dod-sprint-1.md`) et préparer le Sprint 2.
+
+## 4. Productions attendues
+
+### Documentation
+
+- `sprints/sprint-1.md`
+- `docs/conception/contexte-cas-utilisation.md`
+- `docs/architecture/adr-01-architecture-couches.md`
+- `docs/architecture/schema-donnees.md`
+- `docs/recette/tests-utilisabilite.md`
+- `docs/qualite/rapport-dod-sprint-1.md`
+- `scrum/backlog-refinement-s2.md`
+
+### Application
+
+- `src/database/migrations/2026_12_09_160000_create_articles_table.php`
+- `src/app/Models/Article.php`
+- `src/database/factories/ArticleFactory.php`
+- `src/database/seeders/ArticleSeeder.php`
+- `src/app/Services/ArticleService.php`
+- `src/app/Http/Controllers/HomeController.php`
+- `src/app/Http/Controllers/ArticleController.php`
+- `src/routes/web.php`
+- `src/resources/views/layouts/app.blade.php`
+- `src/resources/views/home.blade.php`
+- `src/resources/views/articles/show.blade.php`
+- `src/resources/views/errors/404.blade.php`
+- `src/tests/Unit/ArticleServiceTest.php`
+- `src/tests/Feature/ArticleConsultationTest.php`
+
+## 5. Vérification du travail
+
+À la fin de cette période, vérifier que :
+
+- Les contrôleurs délèguent les requêtes à `ArticleService`.
+- La base MySQL est migrée et peuplée sans erreur.
+- La page d'accueil et la page d'un article s'affichent sans erreur.
+- Un article brouillon ou introuvable retourne la page `errors/404.blade.php` avec statut 404.
+- Tous les tests PHPUnit passent au vert.
+
+## 6. Bilan
+
+- **Travail réalisé :**
+- **Travail restant :**
+- **Difficultés rencontrées :**
