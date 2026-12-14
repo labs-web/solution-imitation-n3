@@ -35,15 +35,15 @@ cd sprint-01/src
 ```
 
 ### Étape 2 : Installer les dépendances PHP et JavaScript
+
+> [!IMPORTANT]
+> **Rappel — Déjà installé via le Sprint 00 ?**
+> Si vous avez déjà exécuté l'installation dans `sprint-00/src` et créé les raccourcis (jonctions) vers ce sprint, **n'exécutez pas** `composer install` ni `npm install` ci-dessous (`vendor/` et `node_modules/` sont déjà liés). Passez directement à l'Étape 3.
+
+*(Uniquement si vous installez ce sprint de manière isolée sans passer par `sprint-00` :)*
 ```bash
 composer install
 npm install
-```
-
-Pour Installer les autres Sprints utilisez les lignes de commandes suivantes : 
-
-```bash
-
 ```
 
 ### Étape 3 : Configurer le fichier d'environnement `.env`

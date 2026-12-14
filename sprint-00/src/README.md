@@ -1,9 +1,9 @@
-# Solution de Référence : Blog des Lauréats (Laravel 13)
+# Solution de Référence — Sprint 00 : Initialisation & Hello World (Laravel 13)
 
 ## 1. Présentation de l'Application
 - **Palier :** N3 — Professionnaliser
-- **Stack technique :** PHP 8.3+ (PHP 8.5 local), Laravel 13, MySQL 8.0, Blade, Tailwind CSS v4, Preline UI, Alpine.js, PHPUnit
-- **Objectif fonctionnel :** Plateforme collaborative permettant aux lauréats de publier des articles techniques et des retours d'expérience pour les apprenants et recruteurs.
+- **Stack technique :** PHP 8.3+ (PHP 8.5 local), Laravel 13, Blade, Tailwind CSS v4, Vite, PHPUnit 12
+- **Objectif fonctionnel :** Valider l'environnement technique local (PHP, Laravel, Vite) via une page de démarrage *Hello World* (`/hello`).
 
 ---
 
@@ -12,34 +12,56 @@ Avant de commencer, vérifiez que ces outils sont installés sur votre poste :
 - **PHP :** version `8.3` ou supérieure (avec extensions `pdo_mysql`, `mbstring`, `openssl`, `fileinfo`, `zip`, `gd`)
 - **Composer :** version `2.x`
 - **Node.js & NPM :** Node `20+` et NPM `10+`
-- **MySQL :** version `8.0` (serveur démarré)
 - **Git**
 
 > [!TIP]
 > **Si vous avez deux versions de PHP sous Windows (ex: PHP 8.2 pour Apache et PHP 8.5 pour Laravel 13) :**
 > Exécutez cette commande dans votre terminal PowerShell pour utiliser PHP 8.5 uniquement dans la session courante :
-> ```powershell
-> $env:PATH = "C:\php_8.5;$env:PATH"
-> php -v
-> ```
+
+```powershell
+$env:PATH = "C:\php_8.5;$env:PATH"
+php -v
+```
 
 ---
 
-## 3. Installation Pas-à-Pas (Pour les Apprenants)
+## 3. Installation Unique (Valable pour les 7 Sprints)
 
-### Étape 1 : Cloner le dépôt et accéder au code Laravel
+### Étape 1 : Cloner le dépôt et accéder à `sprint-00/src`
 ```bash
-git clone https://github.com/spartelskills/data-realisation-n3.git
-cd data-realisation-n3/realisation-globale/src
+git clone https://github.com/labs-web/solution-imitation-n3.git
+cd solution-imitation-n3/sprint-00/src
 ```
 
-### Étape 2 : Installer les dépendances PHP et JavaScript
+### Étape 2 : Installer les dépendances PHP et JavaScript une seule fois
+Exécutez cette installation **une seule fois** dans `sprint-00/src` (elle couvre aussi `laravel/sanctum` utilisé à partir du Sprint 05) :
 ```bash
 composer install
+composer require laravel/sanctum
 npm install
 ```
 
-### Étape 3 : Configurer le fichier d'environnement `.env`
+### Étape 3 : Créer les raccourcis (`vendor` et `node_modules`) pour les Sprints 01 à 06
+Au lieu de copier les dossiers ou de relancer `composer install` / `npm install` dans chaque sprint, créez des raccourcis (jonctions) vers `sprint-00/src` :
+
+**Sous Windows PowerShell (sans droits administrateur) :**
+```powershell
+1..6 | ForEach-Object {
+  $target = "..\..\sprint-0$_\src"
+  New-Item -ItemType Junction -Path "$target\vendor" -Target (Resolve-Path ".\vendor") -Force
+  New-Item -ItemType Junction -Path "$target\node_modules" -Target (Resolve-Path ".\node_modules") -Force
+}
+```
+
+**Sous Linux / macOS / Git Bash :**
+```bash
+for i in 1 2 3 4 5 6; do
+  ln -sfn "$(pwd)/vendor" "../../sprint-0${i}/src/vendor"
+  ln -sfn "$(pwd)/node_modules" "../../sprint-0${i}/src/node_modules"
+done
+```
+
+### Étape 4 : Configurer le fichier d'environnement `.env`
 ```bash
 # Sous Linux / macOS / Git Bash :
 cp .env.example .env
@@ -51,54 +73,17 @@ Puis générez la clé de sécurité Laravel :
 ```bash
 php artisan key:generate
 ```
+*(Aucune migration de base de données n'est requise pour le Sprint 00.)*
 
-### Étape 4 : Configurer MySQL et créer la base de données
-Ouvrez le fichier `.env` et renseignez vos identifiants MySQL :
-```env
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=blog_laureats
-DB_USERNAME=root
-DB_PASSWORD=votre_mot_de_passe
-```
-
-Laravel peut créer la base automatiquement lors de la première migration. Lancez :
+### Étape 5 : Compiler les assets front-end
 ```bash
-php artisan migrate
-```
-Si la base `blog_laureats` n'existe pas encore, Laravel affiche :
-```text
-WARN  The database 'blog_laureats' does not exist on the 'mysql' connection.
-Would you like to create it? (yes/no) [yes]
-```
-Tapez `yes` puis validez avec `Entrée` pour que Laravel crée la base et exécute les tables.
-
-Pour la base de tests automatisés (`blog_laureats_test`), créez `.env.testing` depuis `.env.testing.example` avec vos identifiants MySQL, puis exécutez :
-```bash
-Copy-Item .env.testing.example .env.testing
-php artisan migrate --env=testing
-```
-
-### Étape 5 : Charger les données de démonstration (Seeders)
-```bash
-php artisan db:seed
-```
-*(Ou en une seule commande : `php artisan migrate --seed`)*
-
-### Étape 6 : Compiler les styles Tailwind CSS, Preline UI et Alpine.js
-```bash
-# Compilation pour la production ou test simple :
 npm run build
-
-# Ou mode développement avec rechargement automatique (dans un second terminal) :
-npm run dev
 ```
 
 ---
 
 ## 4. Lancement des Tests Automatisés
-Exécutez la suite de tests unitaires et fonctionnels (PHPUnit) :
+Exécutez la suite de tests (PHPUnit) :
 ```bash
 php artisan test
 ```
@@ -110,5 +95,4 @@ Lancez le serveur de développement Laravel :
 ```bash
 php artisan serve
 ```
-Ouvrez votre navigateur et accédez à l'application sur :
-`http://127.0.0.1:8000`
+Ouvrez votre navigateur et accédez à `http://127.0.0.1:8000/hello`.
