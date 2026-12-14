@@ -35,12 +35,16 @@ cd data-realisation-n3/realisation-globale/src
 
 ### Étape 2 : Installer les dépendances PHP et JavaScript
 
-> [!IMPORTANT]
-> **Rappel — Déjà installé via le Sprint 00 ?**
-> Si vous avez déjà exécuté l'installation dans `sprint-00/src` et créé les raccourcis (jonctions) vers ce sprint, **n'exécutez pas** `composer install` ni `npm install` ci-dessous (`vendor/` et `node_modules/` sont déjà liés). Passez directement à l'Étape 3.
+> [!TIP]
+> **Déjà installé dans le Sprint 00 ?**
+> Vous pouvez simplement copier les deux dossiers `vendor` et `node_modules` depuis `sprint-00/src` sans relancer l'installation :
+> ``powershell
+> cp -r ..\..\sprint-00\src\vendor .
+> cp -r ..\..\sprint-00\src\node_modules .
+> ``
 
-*(Uniquement si vous installez ce sprint de manière isolée sans passer par `sprint-00` :)*
-```bash
+Sinon, lancez l'installation standard :
+```powershell
 composer install
 npm install
 ```
@@ -76,6 +80,7 @@ Tapez `yes` puis validez avec `Entrée` pour que Laravel crée la base et exécu
 Pour la base de tests automatisés (`blog_laureats_s2_test`), créez `.env.testing` depuis `.env.testing.example` avec vos identifiants MySQL, puis exécutez :
 ```bash
 cp .env.testing.example .env.testing
+php artisan key:generate --env=testing
 php artisan migrate --env=testing
 ```
 
