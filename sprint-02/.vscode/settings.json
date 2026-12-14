@@ -1,0 +1,17 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true
+    },
+    "phpunit.php": "C:\\php_8.5\\php.exe",
+    "phpunit.phpunit": "${workspaceFolder}/src/vendor/bin/phpunit",
+    "phpunit.args": [
+        "-c",
+        "${workspaceFolder}/src/phpunit.xml"
+    ],
+    "phpunit.saveBeforeTest": true
+}

@@ -3,4 +3,5 @@
 $env:PATH = "C:\php_8.5;$env:PATH"
 php -v
 
-cd .\src
+php artisan test
+
