@@ -18,33 +18,21 @@
                         Blog des Lauréats — Hello World
                     </h1>
                     <p class="mt-1 text-sm text-slate-600">
-                        Vérification de la pile PHP 8.5, Laravel 13, Tailwind CSS et MySQL 8.0.
+                        Vérification de la pile PHP {{ $phpVersion }}, Laravel 13 et Tailwind CSS.
                     </p>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
                     <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Runtime PHP</p>
                     <p class="mt-1 text-lg font-bold text-slate-900">PHP {{ $phpVersion }}</p>
-                    <p class="mt-1 text-xs text-emerald-700">Isolé sans modifier Apache</p>
                 </div>
 
                 <div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
                     <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Framework</p>
                     <p class="mt-1 text-lg font-bold text-slate-900">Laravel {{ $laravelVersion }}</p>
                     <p class="mt-1 text-xs text-emerald-700">Vite + Tailwind CSS</p>
-                </div>
-
-                <div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
-                    <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Base de données MySQL</p>
-                    @if($mysqlConnected)
-                        <p class="mt-1 text-lg font-bold text-emerald-700">Connecté</p>
-                        <p class="mt-1 text-xs text-slate-600">Base : {{ $databaseName }}</p>
-                    @else
-                        <p class="mt-1 text-lg font-bold text-amber-700">Non connecté</p>
-                        <p class="mt-1 text-xs text-slate-600">Base cible : {{ $databaseName }}</p>
-                    @endif
                 </div>
             </div>
         </div>

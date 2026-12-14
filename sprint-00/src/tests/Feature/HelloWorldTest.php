@@ -14,6 +14,5 @@ class HelloWorldTest extends TestCase
         $response->assertSee('Blog des Lauréats — Hello World');
         $response->assertSee('Laravel ' . app()->version());
         $response->assertSee('PHP ' . PHP_VERSION);
-        $response->assertSee('Connecté');
     }
 }
