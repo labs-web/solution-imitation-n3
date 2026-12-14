@@ -1,19 +1,22 @@
-# ADR-01 : Architecture en Deux Couches (Contrôleur Mince -> Service -> Eloquent)
+# ADR-01 : Organisation en 2 couches (Contrôleur léger -> Service métier)
 
 - **Statut :** Accepté
 - **Date :** 2026-12-09
-- **Contexte :** Le Sprint 1 implémente la page d'accueil publique et la consultation d'un article connecté à MySQL (`US-01`). Sans séparation claire, la logique de requête et d'erreur 404 finit dans le contrôleur.
+
+## Contexte
+Pendant le Sprint 1, l'application doit afficher la liste des articles sur la page d'accueil et ouvrir un article complet (`US-01`). Si l'on place les requêtes vers la base de données directement dans le Contrôleur, la logique métier se mélange à la couche de présentation.
 
 ## Décision
-Nous adoptons une **architecture pragmatique en 2 couches** sous **Laravel 13** :
-- `HomeController` et `ArticleController` restent strictement minces et reçoivent `ArticleService` par injection de dépendances dans leur constructeur.
-- `ArticleService` porte la logique métier (temps de lecture, rejet si absent ou non publié) et appelle directement `Article::query()->published()->...`.
-- Nous n'ajoutons pas d'interfaces `Contracts/` ni de classes `Repositories/`, car les apprenants travaillent exclusivement sur MySQL 8.0 avec Eloquent sans besoin de changer de source de données.
+Nous organisons l'architecture en **2 couches simples** :
+- Le **Contrôleur** reste léger : il reçoit la demande de l'utilisateur, appelle le Service métier et affiche la vue.
+- Le **Service métier** s'occupe de rechercher les articles publiés dans la base de données et de gérer le cas où l'article n'existe pas.
+
+Nous n'ajoutons pas de couches supplémentaires inutiles pour garder l'architecture simple à comprendre et à maintenir.
 
 ## Conséquences
 - **Avantages :**
-  - Contrôleurs lisibles de moins de 25 lignes sans logique SQL.
-  - Code simple, direct et adapté aux épreuves de Live Coding de 40 minutes.
-  - Tests TDD réalistes exécutés sur MySQL de test (`RefreshDatabase`) validant le vrai SQL.
-- **Compromis :**
-  - Couplage assumé du Service avec l'ORM Eloquent et MySQL 8.0.
+  - La couche de présentation reste légère et lisible.
+  - La logique métier et l'accès aux données sont centralisés dans le Service métier.
+  - Les tests sont plus simples à écrire.
+- **Limites :**
+  - Le Service métier est directement couplé à la base de données du projet, ce qui suffit pour le périmètre actuel.
