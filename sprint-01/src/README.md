@@ -18,10 +18,11 @@ Avant de commencer, vérifiez que ces outils sont installés sur votre poste :
 > [!TIP]
 > **Si vous avez deux versions de PHP sous Windows (ex: PHP 8.2 pour Apache et PHP 8.5 pour Laravel 13) :**
 > Exécutez cette commande dans votre terminal PowerShell pour utiliser PHP 8.5 uniquement dans la session courante :
-> ```powershell
-> $env:PATH = "C:\php_8.5;$env:PATH"
-> php -v
-> ```
+
+```powershell
+$env:PATH = "C:\php_8.5;$env:PATH"
+php -v
+```
 
 ---
 
@@ -29,8 +30,8 @@ Avant de commencer, vérifiez que ces outils sont installés sur votre poste :
 
 ### Étape 1 : Cloner le dépôt et accéder au code Laravel
 ```bash
-git clone https://github.com/spartelskills/data-realisation-n3.git
-cd data-realisation-n3/realisation-globale/src
+git clone https://github.com/labs-web/solution-imitation-n3.git
+cd sprint-01/src
 ```
 
 ### Étape 2 : Installer les dépendances PHP et JavaScript
@@ -39,11 +40,15 @@ composer install
 npm install
 ```
 
-### Étape 3 : Configurer le fichier d'environnement `.env`
-```bash
-# Sous Linux / macOS / Git Bash :
-cp .env.example .env
+Pour Installer les autres Sprints utilisez les lignes de commandes suivantes : 
 
+```bash
+
+```
+
+### Étape 3 : Configurer le fichier d'environnement `.env`
+
+```bash
 # Sous Windows PowerShell :
 Copy-Item .env.example .env
 ```
