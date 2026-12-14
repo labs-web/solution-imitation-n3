@@ -13,5 +13,6 @@
         "-c",
         "${workspaceFolder}/src/phpunit.xml"
     ],
-    "phpunit.saveBeforeTest": true
+    "phpunit.saveBeforeTest": true,
+    "hide-files.files": []
 }

@@ -57,7 +57,7 @@ Ouvrez le fichier `.env` et renseignez vos identifiants MySQL :
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=blog_laureats
+DB_DATABASE=blog_laureats_s4
 DB_USERNAME=root
 DB_PASSWORD=votre_mot_de_passe
 ```
@@ -66,14 +66,14 @@ Laravel peut créer la base automatiquement lors de la première migration. Lanc
 ```bash
 php artisan migrate
 ```
-Si la base `blog_laureats` n'existe pas encore, Laravel affiche :
+Si la base `blog_laureats_s4` n'existe pas encore, Laravel affiche :
 ```text
-WARN  The database 'blog_laureats' does not exist on the 'mysql' connection.
+WARN  The database 'blog_laureats_s4' does not exist on the 'mysql' connection.
 Would you like to create it? (yes/no) [yes]
 ```
 Tapez `yes` puis validez avec `Entrée` pour que Laravel crée la base et exécute les tables.
 
-Pour la base de tests automatisés (`blog_laureats_test`), créez `.env.testing` depuis `.env.testing.example` avec vos identifiants MySQL, puis exécutez :
+Pour la base de tests automatisés (`blog_laureats_s4_test`), créez `.env.testing` depuis `.env.testing.example` avec vos identifiants MySQL, puis exécutez :
 ```bash
 cp .env.testing.example .env.testing
 php artisan migrate --env=testing
