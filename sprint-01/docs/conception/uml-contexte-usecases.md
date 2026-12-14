@@ -1,50 +1,33 @@
-# Modélisation UML : Contexte Système et Cas d'Utilisation
+# Modélisation UML : Contexte Système et Cas d'Utilisation (Sprint 1)
 
-Ce document modélise les frontières du **Blog des Lauréats** et ses cas d'utilisation principaux en syntaxe Mermaid.js, en lien avec le [Product Backlog](../../scrum/product-backlog.md) et les [Personas](../analyse/personas.md).
+Ce document modélise les frontières du **Blog des Lauréats** et ses cas d'utilisation pour le **Sprint 1** en syntaxe Mermaid.js (`usecase-beta`, [documentation officielle](https://mermaid.js.org/syntax/usecase.html)), en lien avec le [Product Backlog](../../scrum/product-backlog.md) et les [Personas](../analyse/personas.md).
 
 ## 1. Diagramme de Contexte Système
 
 ```mermaid
-flowchart LR
-    VIS["Visiteur / Apprenant (Youssef)"] -->|"Consulte articles et profils"| SYS["Blog des Lauréats (Laravel)"]
-    AUT["Lauréat Auteur (Sara)"] -->|"Rédige et soumet des articles"| SYS
-    MOD["Modérateur / Admin (Karim)"] -->|"Valide, modère et administre"| SYS
-    SYS -->|"Persiste et lit les données"| DB[("MySQL")]
+usecase-beta
+actor Visiteur("Visiteur / Apprenant (Youssef)")
+Blog[Blog des Lauréats]
+
+Visiteur -- Consulte la liste et les articles -- Blog
 ```
 
-## 2. Diagramme de Cas d'Utilisation Macro
+## 2. Diagramme de Cas d'Utilisation (Sprint 1)
 
 ```mermaid
-flowchart TD
-    Y["Youssef (Apprenant / Visiteur)"]
-    S["Sara (Lauréate Auteure)"]
-    K["Karim (Modérateur / Admin)"]
+usecase-beta
+actor Visiteur("Visiteur / Apprenant (Youssef)")
 
-    subgraph BL["Périmètre : Blog des Lauréats"]
-        UC1["Consulter la liste des articles publiés (US-02)"]
-        UC2["Lire un article complet et temps de lecture (US-01, US-10)"]
-        UC3["Filtrer et rechercher en SPA Alpine.js (US-03, US-07)"]
-        UC4["Consulter l'annuaire des lauréats (US-09)"]
-        UC5["S'authentifier et gérer son profil (US-04)"]
-        UC6["Rédiger un article avec tags et soumettre (US-05, US-06)"]
-        UC7["Modérer et publier un article (US-08)"]
-        UC8["Gérer catégories, tags et rôles RBAC (US-03, US-08)"]
-    end
+systemBoundary "Périmètre : Blog des Lauréats"
+    UC1_1("UC1.1 : Consulter la liste des articles publiés (US-01)")
+    UC1_2("UC1.2 : Lire un article publié complet (US-01)")
+end
 
-    Y --> UC1
-    Y --> UC2
-    Y --> UC3
-    Y --> UC4
-
-    S --> UC5
-    S --> UC6
-    S -.->|"Hérite des droits de lecture"| Y
-
-    K --> UC7
-    K --> UC8
-    K -.->|"Peut consulter"| UC1
+Visiteur -- UC1_1
+Visiteur -- UC1_2
+UC1_2 ..> : extend UC1_1
 ```
 
 ## 3. Focus Sprint 1 (Tranche Active)
 - **Acteur principal :** Visiteur / Apprenant (*Youssef*).
-- **Cas actifs en Sprint 1 :** `UC1` (liste des articles publiés sur `/`) et `UC2` (lecture complète sur `/articles/{id}` avec gestion 404).
+- **Cas actifs en Sprint 1 :** `UC1.1` (liste des articles publiés sur `/`) et `UC1.2` (lecture complète sur `/articles/{id}` avec gestion 404).

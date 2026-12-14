@@ -1,58 +1,43 @@
-# Modélisation UML : Contexte Système et Cas d'Utilisation
+# Modélisation UML : Contexte Système et Cas d'Utilisation (Sprint 2)
 
-Ce document modélise les frontières du **Blog des Lauréats** et ses cas d'utilisation principaux en syntaxe Mermaid.js, en lien avec le [Product Backlog](../../scrum/product-backlog.md) et les [Personas](../analyse/personas.md).
+Ce document modélise les frontières du **Blog des Lauréats** et ses cas d'utilisation cumulés jusqu'au **Sprint 2** en syntaxe Mermaid.js (`usecase-beta`, [documentation officielle](https://mermaid.js.org/syntax/usecase.html)), en lien avec le [Product Backlog](../../scrum/product-backlog.md) et les [Personas](../analyse/personas.md).
 
 ## 1. Diagramme de Contexte Système
 
 ```mermaid
-flowchart LR
-    VIS["Visiteur / Apprenant (Youssef)"] -->|"Consulte articles et profils"| SYS["Blog des Lauréats (Laravel 13)"]
-    AUT["Lauréat Auteur (Sara)"] -->|"Rédige et soumet des articles"| SYS
-    MOD["Modérateur / Admin (Karim)"] -->|"Valide, modère et administre"| SYS
-    SYS -->|"Persiste et lit les données"| DB[("MySQL 8.0")]
-    SYS -->|"Expose les flux JSON"| API["Clients API / SPA Alpine.js"]
+usecase-beta
+actor Visiteur("Visiteur / Apprenant (Youssef)")
+actor Admin("Administrateur (Karim)")
+Blog[Blog des Lauréats]
+
+Visiteur -- Consulte et filtre les articles -- Blog
+Admin -- Gère les catégories -- Blog
 ```
 
-## 2. Diagramme de Cas d'Utilisation Macro (Mermaid `usecase-beta`)
+## 2. Diagramme de Cas d'Utilisation (Cumul Sprints 1–2)
 
 ```mermaid
 usecase-beta
-direction LR
+actor Visiteur("Visiteur / Apprenant (Youssef)")
+actor Admin("Administrateur (Karim)")
 
-actor Visiteur("Youssef (Visiteur / Apprenant)")
-actor Laureat("Sara (Lauréate Auteure)")
-actor Admin("Karim (Modérateur / Admin)")
+Admin --|> Visiteur
 
-Visiteur <|-- Laureat : Generalization
-Visiteur <|-- Admin : Generalization
-
-systemBoundary "Blog des Lauréats"
-    UC1("Consulter liste et carrousel d'articles (US-02)")
-    UC2("Lire un article complet et temps de lecture (US-01, US-10)")
-    UC3("Filtrer par catégorie et rechercher (US-03A, US-07)")
-    UC4("Consulter l'annuaire des lauréats (US-09)")
-    UC5("S'authentifier et gérer son profil (US-04)")
-    UC6("Rédiger un article avec tags et soumettre (US-05, US-06)")
-    UC7("Modérer et publier un article (US-08)")
-    UC8("Gérer les catégories /admin/categories (US-03B)")
-    UC9("Gérer tags et rôles RBAC (US-05, US-08)")
+systemBoundary "Périmètre : Blog des Lauréats"
+    UC1_1("UC1.1 : Consulter la liste des articles publiés")
+    UC1_2("UC1.2 : Lire un article publié complet")
+    UC2_1("UC2.1 : Filtrer les articles par catégorie (US-03A)")
+    UC2_2("UC2.2 : Gérer les catégories /admin/categories (US-03B)")
 end
 
-Visiteur --> UC1
-Visiteur --> UC2
-Visiteur --> UC3
-Visiteur --> UC4
-
-Laureat --> UC5
-Laureat --> UC6
-
-Admin --> UC7
-Admin --> UC8
-Admin --> UC9
-
-UC6 ..> UC5 : <<include>>
+Visiteur -- UC1_1
+Visiteur -- UC1_2
+Visiteur -- UC2_1
+Admin -- UC2_2
+UC1_2 ..> : extend UC1_1
+UC2_1 ..> : extend UC1_1
 ```
 
 ## 3. Focus Incrémental
-- **Sprint 1 :** `UC1` (liste `/`) et `UC2` (lecture `/articles/{id}` avec 404).
-- **Sprint 2 (Tranche Active) :** `UC1` (carrousel 3 articles), `UC3` (`US-03A` filtrage public par catégorie) et `UC8` (`US-03B` CRUD Admin `/admin/categories`).
+- **Sprint 1 :** `UC1.1` (liste `/`) et `UC1.2` (lecture `/articles/{id}` avec 404).
+- **Sprint 2 (Tranche Active) :** `UC2.1` (`US-03A` filtrage public par catégorie) et `UC2.2` (`US-03B` CRUD Admin `/admin/categories`).
