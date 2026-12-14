@@ -46,15 +46,8 @@ npm install
 ```
 
 ### Étape 3 : Configurer le fichier d'environnement `.env`
-```bash
-# Sous Linux / macOS / Git Bash :
+```powershell
 cp .env.example .env
-
-# Sous Windows PowerShell :
-Copy-Item .env.example .env
-```
-Puis générez la clé de sécurité Laravel :
-```bash
 php artisan key:generate
 ```
 
@@ -82,7 +75,7 @@ Tapez `yes` puis validez avec `Entrée` pour que Laravel crée la base et exécu
 
 Pour la base de tests automatisés (`blog_laureats_test`), créez `.env.testing` depuis `.env.testing.example` avec vos identifiants MySQL, puis exécutez :
 ```bash
-Copy-Item .env.testing.example .env.testing
+cp .env.testing.example .env.testing
 php artisan migrate --env=testing
 ```
 

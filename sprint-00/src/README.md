@@ -34,43 +34,32 @@ cd solution-imitation-n3/sprint-00/src
 ```
 
 ### Étape 2 : Installer les dépendances PHP et JavaScript une seule fois
-Exécutez cette installation **une seule fois** dans `sprint-00/src` (elle couvre aussi `laravel/sanctum` utilisé à partir du Sprint 05) :
+Exécutez cette installation **une seule fois** dans `sprint-00/src` (valable pour les 7 sprints) :
 ```bash
 composer install
-composer require laravel/sanctum
 npm install
 ```
 
 ### Étape 3 : Créer les raccourcis (`vendor` et `node_modules`) pour les Sprints 01 à 06
-Au lieu de copier les dossiers ou de relancer `composer install` / `npm install` dans chaque sprint, créez des raccourcis (jonctions) vers `sprint-00/src` :
+Au lieu de copier les dossiers ou de relancer `composer install` / `npm install` dans chaque sprint, créez des raccourcis (jonctions Windows) vers `sprint-00/src` dans PowerShell :
 
-**Sous Windows PowerShell (sans droits administrateur) :**
 ```powershell
-1..6 | ForEach-Object {
-  $target = "..\..\sprint-0$_\src"
-  New-Item -ItemType Junction -Path "$target\vendor" -Target (Resolve-Path ".\vendor") -Force
-  New-Item -ItemType Junction -Path "$target\node_modules" -Target (Resolve-Path ".\node_modules") -Force
+foreach ($i in 1..6) {
+  New-Item -ItemType Junction -Path "..\..\sprint-0$i\src\vendor" -Target (Resolve-Path vendor) -Force
+  New-Item -ItemType Junction -Path "..\..\sprint-0$i\src\node_modules" -Target (Resolve-Path node_modules) -Force
 }
 ```
 
-**Sous Linux / macOS / Git Bash :**
-```bash
-for i in 1 2 3 4 5 6; do
-  ln -sfn "$(pwd)/vendor" "../../sprint-0${i}/src/vendor"
-  ln -sfn "$(pwd)/node_modules" "../../sprint-0${i}/src/node_modules"
-done
-```
+**Explication de la commande :**
+- `foreach ($i in 1..6) { ... }` : boucle sur les numéros `1` à `6` (`$i` prend la valeur du sprint courant).
+- `New-Item -ItemType Junction` : crée un **raccourci de dossier Windows** (jonction NTFS, sans droits administrateur et sans copier les fichiers).
+- `-Path "..\..\sprint-0$i\src\vendor"` : emplacement du raccourci à créer dans chaque sprint (`sprint-01` à `sprint-06`).
+- `-Target (Resolve-Path vendor)` : dossier réel cible (`vendor` ou `node_modules` de `sprint-00/src`, converti en chemin complet).
+- `-Force` : remplace le raccourci s'il existe déjà.
 
 ### Étape 4 : Configurer le fichier d'environnement `.env`
-```bash
-# Sous Linux / macOS / Git Bash :
+```powershell
 cp .env.example .env
-
-# Sous Windows PowerShell :
-Copy-Item .env.example .env
-```
-Puis générez la clé de sécurité Laravel :
-```bash
 php artisan key:generate
 ```
 *(Aucune migration de base de données n'est requise pour le Sprint 00.)*
