@@ -43,9 +43,9 @@ Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiqueme
 - **Issue #5 — Service métier `ArticleService` (`T.321.131`) :**
   - **Travail :** Créer `ArticleService` pour isoler les requêtes Eloquent de listing et de consultation d'article publié.
   - **Commit :** `feat(service): creer ArticleService pour lister et consulter les articles (Closes #5)`
-- **Issue #6 — Contrôleurs minces, Routes et Vues Blade (`T.321.132`, `T.321.133`, `T.321.134`) :**
-  - **Travail :** Développer `HomeController`, `ArticleController`, les routes nommées, le layout `app.blade.php`, `home.blade.php`, `articles/show.blade.php` et `errors/404.blade.php`.
-  - **Commit :** `feat(web): ajouter HomeController, ArticleController, vues Blade et 404 (Closes #6)`
+- **Issue #6 — Contrôleurs minces, Routes, Vues Blade, 404 et Pagination (`T.321.132`, `T.321.133`, `T.321.134`, `T.321.135`, `T.321.136`) :**
+  - **Travail :** Développer `HomeController`, `ArticleController`, les routes nommées, `favicon.svg`, le layout `app.blade.php`, `home.blade.php` (puis pagination), `articles/show.blade.php` et `errors/404.blade.php`.
+  - **Commit :** `feat(web): ajouter HomeController, ArticleController, vues Blade, 404 et pagination (Closes #6)`
 - **Issue #7 — Tests automatisés PHPUnit (`T.331.121`, `T.331.122`, `T.331.123`) :**
   - **Travail :** Configurer `RefreshDatabase` sur la base de test et écrire `ArticleServiceTest` et `ArticleConsultationTest`.
   - **Commit :** `test(phpunit): ajouter tests unitaires et feature pour US-01 (Closes #7)`
