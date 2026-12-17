@@ -25,7 +25,7 @@ Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiqueme
 - **Issue #2 — Itération 2 Design Thinking : User Flow, UI Kit, Maquettes HTML et Test Prototype (`T.311.131`, `T.311.132`, `T.311.133`) :**
   - **Travail :** Spécifier `docs/conception/maquettes-sprint-2.md`, prototyper `docs/conception/maquettes-iteration-2/sprint-2-accueil.html` et `docs/conception/maquettes-iteration-2/admin/categories.html`, et tester la maquette S2 avec les utilisateurs (`docs/design-thinking/test-prototype-sprint-2.md`).
   - **Commit :** `docs(design): concevoir et tester les maquettes HTML du sprint 2 (Closes #2)`
-- **Issue #3 — Modélisation UML Itération 2 : Cas d'Utilisation par Acteur, Périmètre S2 et Diagramme de Classes (`T.311.221`, `T.311.222`, `T.311.223`) :**
+- **Issue #3 — Modélisation UML Itération 2 : Cas d'Utilisation par Acteur, Périmètre S2 et Diagramme de Classes (`T.311.221`, `T.311.222`) :**
   - **Travail :** Mettre à jour `uml-usecases-visiteur-iteration-2.md`, `uml-usecases-admin-iteration-2.md`, `uml-usecases-sprint-2-iteration-2.md` et `uml-classes-iteration-2.md`.
   - **Commit :** `docs(uml): modeliser cas d'utilisation et diagramme de classes iteration 2 (Closes #3)`
 - **Issue #4 — Persistance MySQL `categories`, Clé Étrangère `articles` et Relations Eloquent (`T.321.141`, `T.321.142`) :**
