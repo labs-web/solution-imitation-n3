@@ -1,8 +1,10 @@
-# Modélisation UML : Diagramme de Classes (Sprint 2)
+# Modélisation UML : Diagramme de Classes Statique — Itération 2 (Sprint 2)
 
-Ce document modélise les classes métier du Sprint 2 (*Catégories* et *Articles*) en lien avec [architecture-initiale.md](../architecture/architecture-initiale.md).
+- **Itération :** Itération 2 (Sprint 2)
+- **Itération précédente (Sprint 1) :** Modélisation de l'entité statique `Article` (`id`, `title`, `slug`, `excerpt`, `content`, `author_name`, `reading_time`, `is_published`, `published_at`).
+- **Incrément Sprint 2 :** Ajout de l'entité `Category` et de la relation `1` à `0..*` vers `Article`, en lien avec [l'ADR-01](../architecture/adr-01-consultation-article.md). *(Les échanges dynamiques des services `ArticleService` / `CategoryService` relèvent du diagramme de séquence.)*
 
-## 1. Diagramme de Classes Domaine & Services
+## 1. Diagramme de Classes Statique (Itération 2)
 
 ```mermaid
 classDiagram
@@ -12,7 +14,6 @@ classDiagram
         +string slug
         +string color
         +string description
-        +articles() HasMany
     }
 
     class Article {
@@ -26,30 +27,12 @@ classDiagram
         +int reading_time
         +boolean is_published
         +datetime published_at
-        +category() BelongsTo
-        +scopePublished(query) Builder
-    }
-
-    class CategoryService {
-        +listCategoriesWithArticleCount() Collection
-        +createCategory(array data) Category
-        +updateCategory(Category category, array data) Category
-        +deleteCategory(Category category) void
-    }
-
-    class ArticleService {
-        +getFeaturedArticles(int limit) Collection
-        +listPublishedArticles(int perPage, string categorySlug) LengthAwarePaginator
-        +getPublishedArticleOrFail(int id) Article
-        +calculateReadingTime(string content) int
     }
 
     Category "1" --> "0..*" Article : classe
-    CategoryService ..> Category : gère
-    ArticleService ..> Article : consulte
 ```
 
-## 2. Règles de Cardinalité & Intégrité
+## 2. Règles de Cardinalité & Intégrité (Itération 2)
 - Une `Category` peut classer zéro ou plusieurs `Article` (`0..*`).
-- Un `Article` appartient à une `Category` (`belongsTo`) via la clé étrangère `category_id`.
-- La suppression d'une `Category` liée à au moins un `Article` est interdite (`restrictOnDelete` en MySQL et `\DomainException` dans `CategoryService`).
+- Un `Article` appartient à une `Category` (`category_id`).
+- La suppression d'une `Category` liée à au moins un `Article` est interdite (`restrictOnDelete`).

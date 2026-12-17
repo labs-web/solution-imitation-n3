@@ -34,9 +34,9 @@ Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiqueme
 - **Issue #2 — Architecture MVC + Couche Service et ADR-01 (`T.312.111`, `T.312.112`) :**
   - **Travail :** Comprendre les responsabilités et MVC, puis rédiger la fiche `ADR-01` (`docs/architecture/adr-01-consultation-article.md`) justifiant l'architecture **MVC + Couche Service**.
   - **Commit :** `docs(architecture): documenter architecture MVC + Service et ADR-01 (Closes #2)`
-- **Issue #3 — Modélisation UML Contexte et Cas d'utilisation (`T.311.211`, `T.311.212`) :**
-  - **Travail :** Modéliser le diagramme de contexte et les cas d'utilisation de `US-01` en Mermaid (`docs/conception/uml-contexte-usecases.md`).
-  - **Commit :** `docs(uml): modeliser contexte et cas d'utilisation US-01 (Closes #3)`
+- **Issue #3 — Modélisation UML Itération 1 : Contexte, Cas d'utilisation et Classes statiques (`T.311.212`, `T.311.213`, `T.311.214`) :**
+  - **Travail :** Tracer le diagramme de contexte terminé (`Itération 1`) et les cas d'utilisation de `US-01` (`docs/conception/uml-contexte-usecases.md`), puis modéliser le diagramme de classes statique `Article` (`docs/conception/uml-classes.md`).
+  - **Commit :** `docs(uml): modeliser contexte, cas d'utilisation et classes statiques iteration 1 (Closes #3)`
 - **Issue #4 — Base de données MySQL, Modèle, Factory et Seeder (`T.321.121`, `T.321.122`, `T.321.123`) :**
   - **Travail :** Créer la migration `articles`, le modèle `Article`, `ArticleFactory` et `ArticleSeeder` sous MySQL.
   - **Commit :** `feat(db): creer migration, modele Article, factory et seeder (Closes #4)`
