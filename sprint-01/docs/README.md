@@ -20,7 +20,6 @@ Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des 
   - [Spécification de la maquette Sprint 1](./conception/maquettes-sprint-1.md)
   - [Maquette HTML interactive](./conception/maquettes/index.html)
   - [UML Classes statique (Itération 1)](./conception/uml-classes-iteration-1.md)
-  - [Spécification UX & Maquettes Sprint 2](./conception/maquettes-sprint-2.md)
 - **Architecture Logicielle :**
   - [ADR-01 : Consultation d'article (MVC + Couche Service)](./architecture/adr-01-consultation-article.md)
 - **Qualité & DoD :**

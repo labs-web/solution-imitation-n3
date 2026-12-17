@@ -31,6 +31,5 @@ Permettre aux lauréats de s'authentifier, de gérer leur profil, de rédiger de
 - **Prérequis :** Champs profil sur `users` et relation `articles()` sur `User`.
 
 ## 3. Checklist Definition of Ready (DoR)
-- Critères d'acceptation testables validés et estimations vérifiées (`11` Story Points au total).
-- Maquettes S3 spécifiées dans [maquettes-sprint-3.md](../docs/conception/maquettes-sprint-3.md).
+- Critères d'acceptation testables validés et estimations vérifiées (`11` Story Points au total) ; le prototypage UX S3 démarrera au début du Sprint 3.
 - Point d'attention pour S3 : ajouter une section d'authentification propre sans installer de starter kit lourd, et protéger `/admin/categories` par `auth`.

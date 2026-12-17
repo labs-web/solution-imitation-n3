@@ -29,9 +29,8 @@ Dynamiser la page d'accueil avec un carrousel des derniers articles, ajouter le 
   - La liste admin affiche le nom, le `slug`, la couleur et le compteur d'articles associés.
   - Le CRUD génère automatiquement un `slug` unique et valide le nom et la couleur via `FormRequest`.
   - La suppression d'une catégorie liée à des articles est bloquée (`restrictOnDelete` + alerte explicative).
-- **Prérequis :** Schéma `categories` et maquette [admin/categories.html](../docs/conception/maquettes/admin/categories.html).
+- **Prérequis :** Schéma `categories` et maquette d'administration CRUD à concevoir au début du Sprint 2.
 
 ## 3. Checklist Definition of Ready (DoR)
 - Critères d'acceptation testables rédigés et estimations validées.
-- Maquettes S2 spécifiées dans [maquettes-sprint-2.md](../docs/conception/maquettes-sprint-2.md).
-- Dépendances MySQL et services identifiées.
+- Dépendances MySQL et services identifiées ; le prototypage UX S2 démarrera en début de Sprint 2.
