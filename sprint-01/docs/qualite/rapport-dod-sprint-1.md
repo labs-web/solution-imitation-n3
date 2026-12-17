@@ -6,11 +6,11 @@
 - **Responsable :** Lead Tech & Équipe de Développement
 
 ## 2. Contrôles Techniques & Qualité
-- **Architecture en 2 couches :**
+- **Architecture MVC + Couche Service :**
   - `HomeController` et `ArticleController` restent minces (aucune requête Eloquent directe).
   - `ArticleService` encapsule le listing, la lecture avec erreur 404 et interroge directement le modèle `Article`.
 - **Base de données MySQL :**
-  - Migration `create_articles_table` exécutée sur `blog_laureats` et `blog_laureats_test`.
+  - Migration `create_articles_table` exécutée sur `blog_laureats_s1` et `blog_laureats_s1_test`.
   - Seeder `ArticleSeeder` insérant 6 articles (5 publiés, 1 brouillon non publié).
 - **Tests Automatisés (`php artisan test`) :**
   - `11 passed (23 assertions)` en `2.76s`, `0` échec, `0` erreur.
