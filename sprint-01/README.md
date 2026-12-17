@@ -7,8 +7,7 @@ Ce projet implémente l'application de référence **Blog des Lauréats**. Il ut
 - **Documentation d'Ingénierie :** [docs/README.md](./docs/README.md)
 - **Product Backlog Scrum :** [scrum/product-backlog.md](./scrum/product-backlog.md)
 - **Sprint Actif (Sprint 1) :** [sprints/sprint-1.md](./sprints/sprint-1.md) | [pv-review-1.md](./sprints/pv-review-1.md)
-- **Activation PHP 8.5 en session PowerShell :** [use-php85.ps1](./use-php85.ps1)
 
 ## Avancement Actuel
 - **Sprint 0 :** Validé (Cadrage, Cartes d'empathie, Personas, Vision/POV, Backlog MoSCoW, UI Kit, Maquette interactive, Hello World Laravel 13, Review 0 GO).
-- **Sprint 1 :** Validé (Architecture 2 couches `Contrôleur -> Service -> Eloquent`, table `articles` MySQL, accueil & lecture d'article, gestion 404, 11 tests PHPUnit au vert, Discovery S2, Review 1 GO).
+- **Sprint 1 :** Validé (Architecture MVC + Couche Service `Contrôleur -> Service -> Eloquent`, table `articles` MySQL, accueil & lecture d'article, gestion 404, 11 tests PHPUnit au vert, Refinement S2, Review 1 GO).

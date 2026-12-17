@@ -58,8 +58,8 @@ Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiqueme
 ### Documentation
 
 - Fiche du Sprint 1 (`sprints/sprint-1.md`) et Issues GitHub de `US-01`
-- Diagrammes UML (contexte et cas d'utilisation) et fiche `ADR-01`
-- Rapport DoD du Sprint 1 et compte-rendu de clôture (Review, Rétrospective, Discovery S2)
+- Diagrammes UML Itération 1 (contexte, cas d'utilisation et classes statiques) et fiche `ADR-01`
+- Rapport DoD du Sprint 1 et compte-rendu de clôture (Review, Test utilisateur, Refinement S2, Rétrospective)
 
 ### Application
 

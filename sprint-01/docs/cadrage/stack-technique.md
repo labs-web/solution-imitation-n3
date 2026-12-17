@@ -16,7 +16,7 @@ Chaque composant technique répond à cinq critères :
 
 ### Base de Données : MySQL 8.0 (Exclusivement)
 - **Rôle :** Persistance relationnelle des articles, catégories, tags, utilisateurs et rôles.
-- **Justification :** Conformité ACID et intégrité référentielle via clés étrangères (`restrictOnDelete`, `cascadeOnDelete`). Les migrations versionnées gèrent les bases `blog_laureats` et `blog_laureats_test`.
+- **Justification :** Conformité ACID et intégrité référentielle via clés étrangères (`restrictOnDelete`, `cascadeOnDelete`). Les migrations versionnées gèrent les bases `blog_laureats_s1` et `blog_laureats_s1_test`.
 
 ### Interface UI : Tailwind CSS v4 & Preline UI
 - **Rôle :** Design system responsive et composants accessibles.
