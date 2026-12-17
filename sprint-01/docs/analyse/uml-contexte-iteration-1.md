@@ -1,7 +1,7 @@
 # Diagramme de Contexte Système — Itération 1
 
 - **Phase :** Analyse
-- **Itération du diagramme :** Itération 1 *(évoluera vers `uml-contexte-iteration-2.md` uniquement si un nouvel acteur externe apparaît dans un sprint futur)*.
+- **Itération du diagramme :** Itération 1 *(numéro d'itération = numéro de Sprint ; si inchangé au Sprint 2, aucun fichier `iteration-2` n'est créé ; évoluera directement vers `uml-contexte-iteration-5.md` si un nouvel acteur externe apparaît au Sprint 5)*.
 - **Sources :** [Product Backlog](../../scrum/product-backlog.md), [Personas](./personas.md).
 
 ```mermaid

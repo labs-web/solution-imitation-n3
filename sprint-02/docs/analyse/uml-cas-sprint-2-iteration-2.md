@@ -1,8 +1,8 @@
-# Diagramme de Cas d'Utilisation — Sprint 2 (Itération 1)
+# Diagramme de Cas d'Utilisation — Sprint 2 (Itération 2)
 
 - **Phase :** Analyse
 - **Périmètre :** Fonctionnalités à développer dans le **Sprint 2** uniquement (`UC2.1` filtrage public par catégorie et `UC2.2` gestion des catégories).
-- **Itération du diagramme :** Itération 1.
+- **Itération du diagramme :** Itération 2 *(numéro d'itération = Sprint 2)*.
 - **Sprint précédent :** [uml-cas-sprint-1-iteration-1.md](./uml-cas-sprint-1-iteration-1.md).
 
 ```mermaid

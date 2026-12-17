@@ -11,8 +11,8 @@ Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des 
   - [Fiches Personas](./analyse/personas.md)
   - [UML Contexte (Itération 1)](./analyse/uml-contexte-iteration-1.md)
   - [UML Cas Visiteur (Itération 1)](./analyse/uml-cas-visiteur-iteration-1.md) et [Itération 2](./analyse/uml-cas-visiteur-iteration-2.md)
-  - [UML Cas Admin (Itération 1)](./analyse/uml-cas-admin-iteration-1.md)
-  - [UML Cas Sprint 1 (Itération 1)](./analyse/uml-cas-sprint-1-iteration-1.md) et [Sprint 2 (Itération 1)](./analyse/uml-cas-sprint-2-iteration-1.md)
+  - [UML Cas Admin (Itération 2)](./analyse/uml-cas-admin-iteration-2.md)
+  - [UML Cas Sprint 1 (Itération 1)](./analyse/uml-cas-sprint-1-iteration-1.md) et [Sprint 2 (Itération 2)](./analyse/uml-cas-sprint-2-iteration-2.md)
 - **Produit :**
   - [Vision Produit et Point of View (POV)](./produit/vision-produit.md)
 - **Conception & Prototypage :**
