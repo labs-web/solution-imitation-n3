@@ -10,9 +10,8 @@
 - **Parcours 1 — Page d'accueil (`/`) :** Affichage des 5 articles publiés depuis MySQL par ordre antéchronologique ; le brouillon reste masqué.
 - **Parcours 2 — Détail d'article (`/articles/{id}`) :** Affichage complet avec auteur, date, temps de lecture et retour vers l'accueil.
 - **Parcours 3 — Résilience 404 :** L'accès à un identifiant inexistant ou à l'article brouillon retourne la page `errors/404.blade.php` (HTTP 404).
-- **Tests utilisateurs Design Thinking :**
-  - **Résultat Sprint 1 :** Voir [test-utilisateur-sprint-1.md](../design-thinking/test-utilisateur-sprint-1.md) — validé par les utilisateurs (besoin de filtre confirmé).
-  - **Prototype Sprint 2 :** Voir [test-prototype-sprint-2.md](../design-thinking/test-prototype-sprint-2.md) — [maquettes-sprint-2.md](../docs/conception/maquettes-sprint-2.md) validé avec ajustements (compteur d'articles et alerte de suppression).
+- **Test utilisateur de l'incrément Sprint 1 :**
+  - **Résultat Sprint 1 :** Voir [test-utilisateur-sprint-1.md](../design-thinking/test-utilisateur-sprint-1.md) — validé par les utilisateurs (besoin de filtre confirmé pour le Sprint 2).
 
 ## 3. Audit de Conformité à la Definition of Done (DoD)
 - **Rapport DoD :** Voir [rapport-dod-sprint-1.md](../docs/qualite/rapport-dod-sprint-1.md) — tous les critères sont validés.

@@ -9,7 +9,7 @@
 ## 2. Bilan Réflexif (Les 4 Piliers)
 - **Ce qui a bien fonctionné :**
   - Le cycle TDD (Red puis Green) a garanti le filtre `is_published` et la gestion 404 dès le premier essai.
-  - La simplification vers 2 couches (`Contrôleur mince -> Service -> Eloquent`) a supprimé le code "passe-plat" inutile.
+  - La séparation MVC + Couche Service (`Contrôleur mince -> Service -> Eloquent`) a supprimé le code "passe-plat" inutile.
 - **Ce qui a ralenti ou posé problème :**
   - L'absence de catégories empêche encore le visiteur de trier les articles par thème.
   - L'auteur est pour l'instant stocké en simple texte (`author_name`) avant la liaison avec la table `users`.

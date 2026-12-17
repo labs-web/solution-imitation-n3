@@ -14,5 +14,6 @@
         "${workspaceFolder}/src/phpunit.xml"
     ],
     "phpunit.saveBeforeTest": true,
-    "hide-files.files": []
+    "hide-files.files": [],
+    "folder-color.pathColors": []
 }
