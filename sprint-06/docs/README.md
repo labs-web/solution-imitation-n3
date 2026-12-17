@@ -7,12 +7,12 @@ Ce dossier regroupe l'ensemble des livrables d'ingénierie logicielle du projet 
   - [Note de cadrage (In-Scope / Out-of-Scope)](./cadrage/note-cadrage.md)
   - [Dossier de stack technique](./cadrage/stack-technique.md)
 - **Analyse & Produit :**
-  - [Carte d'empathie](./analyse/empathie.md), [Fiches Personas](./analyse/personas.md) et [UML Contexte & Cas d'utilisation](./analyse/uml-contexte-usecases.md)
+  - [Carte d'empathie](./analyse/empathie.md), [Fiches Personas](./analyse/personas.md) et [UML Contexte & Cas d'utilisation (Itération 6)](./analyse/uml-contexte-usecases-iteration-6.md)
   - [Vision Produit et Point of View (POV)](./produit/vision-produit.md)
 - **Conception, UML & Prototypage :**
   - [UI Kit](./conception/ui-kit.md), [User Flow](./conception/user-flow.md) et [Maquettes Sprints 1 à 6](./conception/maquettes-sprint-6.md)
-  - [UML Classes statique](./conception/uml-classes.md)
-  - [UML États Articles](./conception/uml-etats-articles.md), [UML Séquences API](./conception/uml-sequences-api.md) et [UML RBAC Natif](./conception/uml-rbac-natif.md)
+  - [UML Classes statique (Itération 4)](./conception/uml-classes-iteration-4.md)
+  - [UML États Articles (Itération 1)](./conception/uml-etats-articles-iteration-1.md), [UML Séquences API (Itération 1)](./conception/uml-sequences-api-iteration-1.md) et [UML RBAC Natif (Itération 1)](./conception/uml-rbac-natif-iteration-1.md)
 - **Architecture Logicielle (`ADR-01` à `ADR-06`) :**
   - [ADR-01 Consultation](./architecture/adr-01-consultation-article.md), [ADR-02 Catégories](./architecture/adr-02-categories-filtrage.md), [ADR-03 Auth/Tags](./architecture/adr-03-auth-tags-policy.md)
   - [ADR-04 Workflow](./architecture/adr-04-machine-a-etats-middlewares.md), [ADR-05 API Sanctum & SPA](./architecture/adr-05-api-sanctum-spa.md), [ADR-06 RBAC Natif](./architecture/adr-06-rbac-natif-laravel.md)

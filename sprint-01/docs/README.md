@@ -9,7 +9,9 @@ Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des 
 - **Analyse & Utilisateurs :**
   - [Carte d'empathie](./analyse/empathie.md)
   - [Fiches Personas](./analyse/personas.md)
-  - [UML Contexte & Cas d'utilisation](./analyse/uml-contexte-usecases.md)
+  - [UML Contexte (Itération 1)](./analyse/uml-contexte-iteration-1.md)
+  - [UML Cas Visiteur (Itération 1)](./analyse/uml-cas-visiteur-iteration-1.md)
+  - [UML Cas Sprint 1 (Itération 1)](./analyse/uml-cas-sprint-1-iteration-1.md)
 - **Produit :**
   - [Vision Produit et Point of View (POV)](./produit/vision-produit.md)
 - **Conception & Prototypage :**
@@ -17,7 +19,7 @@ Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des 
   - [User Flow de la page d'accueil](./conception/user-flow.md)
   - [Spécification de la maquette Sprint 1](./conception/maquettes-sprint-1.md)
   - [Maquette HTML interactive](./conception/maquettes/index.html)
-  - [UML Classes statique](./conception/uml-classes.md)
+  - [UML Classes statique (Itération 1)](./conception/uml-classes-iteration-1.md)
   - [Spécification UX & Maquettes Sprint 2](./conception/maquettes-sprint-2.md)
 - **Architecture Logicielle :**
   - [ADR-01 : Consultation d'article (MVC + Couche Service)](./architecture/adr-01-consultation-article.md)
