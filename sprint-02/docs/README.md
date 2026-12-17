@@ -23,12 +23,11 @@ Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des 
   - [UML Classes statique (Itération 1)](./conception/uml-classes-iteration-1.md) et [Itération 2](./conception/uml-classes-iteration-2.md)
   - [Spécification UX & Maquettes Sprint 2](./conception/maquettes-sprint-2.md)
 - **Architecture Logicielle :**
-  - [ADR-01 : Consultation d'article (MVC + Couche Service)](./architecture/adr-01-consultation-article.md)
+  - [ADR-01 : Architecture MVC + Couche Service](./architecture/adr-01-consultation-article.md) *(inchangée au Sprint 2)*
 - **Qualité & DoD :**
-  - [Rapport DoD Sprint 1](./qualite/rapport-dod-sprint-1.md)
+  - [Rapport DoD Sprint 1](./qualite/rapport-dod-sprint-1.md) et [Rapport DoD Sprint 2](./qualite/rapport-dod-sprint-2.md)
 
 ## Références Agiles Associées
-- [Product Backlog Scrum](../scrum/product-backlog.md)
-- [Affinement Backlog Sprint 2](../scrum/backlog-refinement-s2.md)
-- [Engagement et revues Sprint 0](../sprints/sprint-0.md)
-- [Engagement et revues Sprint 1](../sprints/sprint-1.md)
+- [Product Backlog Scrum (Itération 1)](../scrum/product-backlog-iteration-1.md)
+- [Affinement Backlog Sprint 2](../scrum/backlog-refinement-s2.md) et [Sprint 3](../scrum/backlog-refinement-s3.md)
+- [Engagement et revues Sprint 0 à Sprint 2](../sprints/sprint-2.md)

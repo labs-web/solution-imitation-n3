@@ -16,7 +16,7 @@
   - Colonne `views_count` incrémentée à chaque consultation publique et cartes de statistiques dans `/dashboard/articles`.
 
 ## 3. Découpage en Tâches Techniques
-- **T4.1 — UML États (`stateDiagram-v2`), `erDiagram` & ADR-04 (4h) :** Rédiger `uml-etats-articles.md`, actualiser `uml-classes.md`, `architecture-initiale.md` et `adr-04-machine-a-etats-middlewares.md`.
+- **T4.1 — UML États (`stateDiagram-v2`) & Classes (`uml-classes.md`) (4h) :** Rédiger `uml-etats-articles.md` et actualiser `uml-classes.md` *(l'architecture reste MVC + Couche Service de l'ADR-01, sans nouvel ADR)*.
 - **T4.2 — Enum `ArticleStatus`, Migration & Seeders/Comptes de test (4h) :** Ajouter `status`, `rejection_reason`, `views_count`, comptes prêts dans `DatabaseSeeder` et `src/README.md`.
 - **T4.3 — `ArticleStateService`, Middleware & Contrôleurs (8h) :** Machine à états, `EnsureActiveProfile`, `Admin\ModerationController`, actions d'état sur `Dashboard\ArticleController`.
 - **T4.4 — Vues Blade Statistiques & Modération (6h) :** Cartes stats + boutons d'état sur `/dashboard/articles`, file `/admin/moderation` et vues sur `/articles/{id}`.

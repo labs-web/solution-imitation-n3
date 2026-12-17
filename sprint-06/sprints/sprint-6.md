@@ -14,7 +14,7 @@
   - Liens de partage LinkedIn et X sans script externe lourd sur la page de lecture d'article (`articles/show.blade.php`).
 
 ## 3. Découpage en Tâches Techniques
-- **T6.1 — Backlog, UML RBAC Natif & ADR-06 (3h) :** Mettre à jour `product-backlog.md`, `stack-technique.md`, rédiger `adr-06-rbac-natif-laravel.md` et `uml-rbac-natif.md`.
+- **T6.1 — Backlog Itération 6, UML RBAC Natif & ADR-03 (3h) :** Mettre à jour `product-backlog-iteration-6.md`, `stack-technique.md`, rédiger `adr-03-rbac-centralise-natif.md` et `uml-rbac-natif.md`.
 - **T6.2 — Enum `UserRole`, Migration & Seeders (3h) :** `app/Enums/UserRole.php`, migration `add_role_to_users_table.php`, `UserFactory` et `DatabaseSeeder`.
 - **T6.3 — Gates, Middleware `role` & `Admin\UserController` (6h) :** `AppServiceProvider`, `EnsureUserHasRole`, `UserService::updateUserRole()`, `UpdateUserRoleRequest`, protection des routes `web.php` et `api.php`.
 - **T6.4 — Vues Blade `/admin/users`, `errors/403`, Navbar & Partage `US-12` (5h) :** `admin/users/index.blade.php`, `errors/403.blade.php`, directives `@can` dans `layouts/app.blade.php` et partage LinkedIn/X.

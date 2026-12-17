@@ -1,4 +1,4 @@
-# Documentation d'Ingénierie : Blog des Lauréats
+﻿# Documentation d'Ingénierie : Blog des Lauréats
 
 Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des Lauréats**.
 
@@ -25,7 +25,7 @@ Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des 
   - [Rapport DoD Sprint 1](./qualite/rapport-dod-sprint-1.md)
 
 ## Références Agiles Associées
-- [Product Backlog Scrum](../scrum/product-backlog.md)
+- [Product Backlog Scrum](../scrum/product-backlog-iteration-1.md)
 - [Affinement Backlog Sprint 2](../scrum/backlog-refinement-s2.md)
 - [Engagement et revues Sprint 0](../sprints/sprint-0.md)
 - [Engagement et revues Sprint 1](../sprints/sprint-1.md)

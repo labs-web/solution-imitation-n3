@@ -15,7 +15,7 @@
   - Endpoints `/api/v1/auth/token`, `/api/v1/my-articles` protégés par `auth:sanctum` et page web `/dashboard/tokens`.
 
 ## 3. Découpage en Tâches Techniques
-- **T5.1 — UML Séquences API & ADR-05 (4h) :** Rédiger `uml-sequences-api.md`, mettre à jour `architecture-initiale.md` et `adr-05-api-sanctum-spa.md`.
+- **T5.1 — UML Séquences API & ADR-02 (4h) :** Rédiger `uml-sequences-api.md` et `adr-02-architecture-hybride-ssr-api.md` *(architecture hybride SSR + API REST + frontend modulaire)*.
 - **T5.2 — Installation Sanctum & Scopes Modèles (4h) :** `laravel/sanctum`, `install:api`, `HasApiTokens`, `Article::scopeSearch()`.
 - **T5.3 — API Resources, `TokenService` & Contrôleurs API/Web (8h) :** `ArticleResource`, `AuthorSummaryResource`, `ArticleApiController`, `AuthTokenController`, `Dashboard\TokenController`.
 - **T5.4 — Architecture JS Alpine.js & Vues Blade (6h) :** `articleApiService.js`, `articleSearch.js`, `app.js`, `home.blade.php`, `dashboard/tokens/index.blade.php`.

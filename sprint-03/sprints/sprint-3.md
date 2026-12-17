@@ -16,7 +16,7 @@
   - Pages `/laureats` (avec compteur d'articles publiés) et `/laureats/{id}`.
 
 ## 3. Découpage en Tâches Techniques
-- **T3.1 — UML Classes, `erDiagram` & ADR-03 (4h) :** Mettre à jour `uml-classes.md`, `uml-contexte-usecases.md`, `architecture-initiale.md` et rédiger `adr-03-auth-tags-policy.md`.
+- **T3.1 — UML Classes (`uml-classes.md`, `uml-contexte-usecases.md`) (4h) :** Mettre à jour `uml-classes.md` et `uml-contexte-usecases.md` *(l'architecture reste MVC + Couche Service de l'ADR-01, sans nouvel ADR)*.
 - **T3.2 — Migrations, Modèles `Tag`/`User`/`Article` & Seeders (6h) :** Champs profil sur `users`, `user_id` sur `articles`, `tags`, `article_tag`.
 - **T3.3 — Services & Policies (`UserService`, `TagService`, `ArticleService`, `ArticlePolicy`) (6h) :** Auth/profil, annuaire, CRUD articles avec `sync()` et règle propriétaire.
 - **T3.4 — FormRequests, Contrôleurs & Routes (6h) :** `AuthController`, `ProfileController`, `LaureateController`, `Dashboard\ArticleController` et middleware `auth` sur `/admin/categories`.

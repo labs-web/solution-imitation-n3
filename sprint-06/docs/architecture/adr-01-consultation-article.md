@@ -1,11 +1,15 @@
-# ADR-01 : Architecture MVC + Couche Service pour la consultation d'article
+# ADR-01 : Architecture MVC + Couche Service
 
 - **Statut :** Accepté
 - **Date :** 2026-12-09
 
 ## Contexte
-Pendant le Sprint 1, l'application doit afficher la liste des articles publiés sur la page d'accueil et ouvrir un article complet (`US-01`).
-Dans une architecture **MVC** classique (*Modèle — Vue — Contrôleur*), si l'on place les requêtes vers les données et les calculs métier directement dans le **Contrôleur**, celui-ci devient vite long, difficile à lire et difficile à tester.
+À partir du Sprint 1, l'application doit traiter des règles métier (filtrage des articles publiés, calcul du temps de lecture, gestion d'un article absent) tout en restant simple à lire, tester et faire évoluer sur les sprints suivants.
+
+## Options Envisagées
+- **Option 1 — MVC classique (logique dans le Contrôleur) :** Le contrôleur devient vite long et difficile à tester de façon isolée.
+- **Option 2 — MVC + Couche Service + Repository :** Ajoute une couche supplémentaire d'abstraction au-dessus de l'ORM, inutile à ce stade.
+- **Option 3 — MVC + Couche Service (Retenue) :** Sépare clairement la présentation HTTP (Contrôleur), les règles métier (Service) et l'accès aux données (Modèle).
 
 ## Décision
 Nous ajoutons une **couche Service** à l'architecture **MVC** (**MVC + Couche Service**) :
@@ -21,7 +25,7 @@ flowchart LR
 
 ### Responsabilité de chaque couche
 - **Contrôleur :** Reçoit la demande de l'utilisateur, appelle le Service métier et retourne la Vue adaptée. Il ne contient aucune requête vers la base de données.
-- **Service métier :** Contient les règles métier (filtrer les articles publiés, calculer le temps de lecture, signaler un article absent) et demande les données au Modèle.
+- **Service métier :** Porte les règles métier et demande les données au Modèle.
 - **Modèle :** Représente les données de l'application et communique avec la base de données.
 - **Vue :** Affiche les données en HTML à l'utilisateur.
 

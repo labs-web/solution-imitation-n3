@@ -15,18 +15,35 @@
 - **US-03B — CRUD Administration des Catégories `/admin/categories` (3 Story Points) :**
   - Routes `/admin/categories`, compteur d'articles associés, validation `FormRequest`, blocage de suppression (`restrictOnDelete` + `DomainException`).
 
-## 3. Découpage en Tâches Techniques
-- **T2.1 — Conception UML Classes & ADR-02 (4h) :** Rédiger `uml-classes.md`, mettre à jour `architecture-initiale.md` (`erDiagram`) et `adr-02-categories-filtrage.md`.
-- **T2.2 — Persistance MySQL `categories` + FK `articles` (6h) :** Migrations `create_categories_table` et `add_category_id_to_articles_table`, modèles `Category`/`Article`, factories et seeders.
-- **T2.3 — Services Métier (`CategoryService`, `ArticleService`) (6h) :** Top 3 carrousel, filtrage par slug, CRUD catégories et garde métier `DomainException`.
-- **T2.4 — FormRequests & Contrôleurs (`HomeController`, `Admin\CategoryController`) (6h) :** Validation nom/couleur, routes `/admin/categories`.
-- **T2.5 — Vues Blade Preline UI (8h) :** Carrousel `home.blade.php`, barre de filtres, badges colorés et vues `admin/categories/*`.
-- **T2.6 — Suite de Tests TDD PHPUnit (6h) :** `CategoryServiceTest`, `ArticleServiceTest`, `HomeFilteringTest`, `AdminCategoryCrudTest`.
-- **T2.7 — Piste Discovery S3 (4h) :** `backlog-refinement-s3.md`, `maquettes-sprint-3.md` et maquettes HTML S3.
-- **T2.8 — DoD, Design Thinking, Review 2 & Rétro 2 (4h) :** Rapport DoD, fiches `design-thinking/test-*.md`, PV Review 2 et Rétrospective 2.
+## 3. Découpage en Issues & Messages de Commit (Alignement Autoformation)
+
+Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiquement par son **commit** dédié (`Closes #<numéro>`) pendant la réalisation de la session.
+
+- **Issue #1 — Planifier le Sprint 2, découper `US-02` / `US-03A` / `US-03B` et publier les Issues (`T.352.151`) :**
+  - **Travail :** Relire `scrum/product-backlog-iteration-1.md` et `scrum/backlog-refinement-s2.md`, rédiger `sprints/sprint-2.md` et publier les 7 Issues du Sprint 2.
+  - **Commit :** `docs(scrum): planifier sprint 2 et publier les issues US-02 et US-03 (Closes #1)`
+- **Issue #2 — Itération 2 Design Thinking : User Flow, UI Kit, Maquettes HTML et Test Prototype (`T.311.131`, `T.311.132`, `T.311.133`) :**
+  - **Travail :** Spécifier `design-thinking/maquettes-sprint-2.md`, prototyper `sprint-2-accueil.html` et `admin/categories.html`, et tester la maquette S2 avec les utilisateurs (`design-thinking/test-prototype-sprint-2.md`).
+  - **Commit :** `docs(design): concevoir et tester les maquettes HTML du sprint 2 (Closes #2)`
+- **Issue #3 — Modélisation UML Itération 2 : Cas d'Utilisation par Acteur, Périmètre S2 et Diagramme de Classes (`T.311.221`, `T.311.222`, `T.311.223`) :**
+  - **Travail :** Mettre à jour `uml-usecases-visiteur-iteration-2.md`, `uml-usecases-admin-iteration-2.md`, `uml-usecases-sprint-2-iteration-2.md` et `uml-classes-iteration-2.md`.
+  - **Commit :** `docs(uml): modeliser cas d'utilisation et diagramme de classes iteration 2 (Closes #3)`
+- **Issue #4 — Persistance MySQL `categories`, Clé Étrangère `articles` et Relations Eloquent (`T.321.141`, `T.321.142`) :**
+  - **Travail :** Créer les migrations `create_categories_table` et `add_category_id_to_articles_table` (`restrictOnDelete`), configurer `Category` et `Article` (`hasMany`/`belongsTo`), factories et seeders.
+  - **Commit :** `feat(db): ajouter table categories, cle etrangere articles et relations 1:N (Closes #4)`
+- **Issue #5 — Services Métier, FormRequests, Contrôleurs et Vues Preline UI (`T.321.151`..`T.321.155`) :**
+  - **Travail :** Développer `CategoryService` et `ArticleService` (carrousel, filtrage par slug, `DomainException`), `StoreCategoryRequest` / `UpdateCategoryRequest`, `Admin\CategoryController`, `HomeController`, `routes/web.php`, carrousel/filtres `home.blade.php`, `show.blade.php` et vues `admin/categories/*`.
+  - **Commit :** `feat(web): ajouter carrousel accueil, filtrage par categorie et CRUD /admin/categories (Closes #5)`
+- **Issue #6 — Suite de Tests PHPUnit sur `blog_laureats_s2_test` (`T.331.131`, `T.331.132`, `T.331.133`) :**
+  - **Travail :** Configurer `.env.testing` sur `blog_laureats_s2_test` et valider `CategoryServiceTest`, `ArticleServiceTest`, `HomeFilteringTest` et `AdminCategoryCrudTest` (`27 passed`, `72 assertions`).
+  - **Commit :** `test(phpunit): valider services, filtrage accueil et CRUD categories (Closes #6)`
+- **Issue #7 — Contrôle DoD, Sprint Review 2 (test application), Refinement S3 et Rétrospective 2 (`T.352.161`, `T.352.162`, `T.352.163`) :**
+  - **Travail :** Vérifier la DoD (`docs/qualite/rapport-dod-sprint-2.md`), animer la Sprint Review 2 avec test de l'application (`sprints/pv-review-2.md`, `design-thinking/test-utilisateur-sprint-2.md`), préparer `scrum/backlog-refinement-s3.md` et animer `sprints/retrospective-2.md`.
+  - **Commit :** `docs(scrum): verifier DoD, animer review 2, raffiner sprint 3 et cloturer sprint 2 (Closes #7)`
 
 ## 4. Definition of Done (DoD) du Sprint 2
-- Zéro requête Eloquent dans `HomeController` et `Admin\CategoryController` (architecture 2 couches stricte).
+- Maquettes Sprint 2 testées et validées avec les utilisateurs au début du Sprint 2 (`test-prototype-sprint-2.md`).
+- Zéro requête Eloquent dans `HomeController` et `Admin\CategoryController` (architecture MVC + Couche Service stricte).
 - Contrainte `restrictOnDelete` active en MySQL et message d'erreur clair dans `/admin/categories`.
-- `npm run build` et `php artisan test` passent à 100% sur MySQL de test.
-- Fiches Design Thinking, Review Go/No-Go et Rétrospective validées.
+- `npm run build` et `php artisan test` passent à 100% sur `blog_laureats_s2_test` (`27 passed`, `72 assertions`).
+- Sprint Review 2 (test application), `backlog-refinement-s3.md` (sans maquette S3) et `retrospective-2.md` validés.
