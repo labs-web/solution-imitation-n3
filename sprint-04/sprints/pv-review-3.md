@@ -11,8 +11,8 @@
 - **Parcours 2 — Annuaire (`/laureats` & `/laureats/{id}`) :** Affichage des compteurs d'articles publiés, bio, liens LinkedIn/GitHub et articles associés.
 - **Parcours 3 — Rédaction (`/dashboard/articles`) & `ArticlePolicy` :** Création/édition avec tags `N..N` (`sync()`) et blocage HTTP `403` sur l'article d'un autre auteur.
 - **Tests utilisateurs Design Thinking :**
-  - **Résultat Sprint 3 :** Voir [test-utilisateur-sprint-3.md](../design-thinking/test-utilisateur-sprint-3.md) — validé.
-  - **Prototype Sprint 4 :** Voir [test-prototype-sprint-4.md](../design-thinking/test-prototype-sprint-4.md) — [maquettes-sprint-4.md](../docs/conception/maquettes-sprint-4.md) validé avec ajustements.
+  - **Résultat Sprint 3 :** Voir [test-utilisateur-sprint-3.md](../docs/design-thinking/test-utilisateur-sprint-3.md) — validé.
+  - **Prototype Sprint 4 :** Voir [test-prototype-sprint-4.md](../docs/design-thinking/test-prototype-sprint-4.md) — [maquettes-sprint-4.md](../docs/conception/maquettes-sprint-4.md) validé avec ajustements.
 
 ## 3. Audit de Conformité à la Definition of Done (DoD)
 - **Rapport DoD :** Voir [rapport-dod-sprint-3.md](../docs/qualite/rapport-dod-sprint-3.md) — tous les critères validés.

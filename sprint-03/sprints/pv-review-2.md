@@ -11,8 +11,8 @@
 - **Parcours 2 — Filtrage par catégorie (`/?category=`):** Filtrage par badges (*Tous*, *Laravel*, *Architecture*...) et état vide sur *DevOps* (`0` article) avec lien *Voir tous les articles*.
 - **Parcours 3 — CRUD `/admin/categories` :** Liste avec compteur d'articles, création avec slug unique, édition et blocage explicite si la catégorie contient des articles.
 - **Tests utilisateurs Design Thinking :**
-  - **Résultat Sprint 2 :** Voir [test-utilisateur-sprint-2.md](../design-thinking/test-utilisateur-sprint-2.md) — validé.
-  - **Prototype Sprint 3 :** Voir [test-prototype-sprint-3.md](../design-thinking/test-prototype-sprint-3.md) — [maquettes-sprint-3.md](../docs/conception/maquettes-sprint-3.md) validé avec ajustements.
+  - **Résultat Sprint 2 :** Voir [test-utilisateur-sprint-2.md](../docs/design-thinking/test-utilisateur-sprint-2.md) — validé.
+  - **Prototype Sprint 3 :** Voir [test-prototype-sprint-3.md](../docs/design-thinking/test-prototype-sprint-3.md) — [maquettes-sprint-3.md](../docs/conception/maquettes-sprint-3.md) validé avec ajustements.
 
 ## 3. Audit de Conformité à la Definition of Done (DoD)
 - **Rapport DoD :** Voir [rapport-dod-sprint-2.md](../docs/qualite/rapport-dod-sprint-2.md) — tous les critères validés.

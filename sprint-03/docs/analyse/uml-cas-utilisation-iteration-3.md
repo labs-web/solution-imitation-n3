@@ -1,6 +1,6 @@
 # Modélisation UML : Contexte Système et Cas d'Utilisation (Sprint 3)
 
-Ce document modélise les frontières du **Blog des Lauréats** et ses cas d'utilisation cumulés jusqu'au **Sprint 3** en syntaxe Mermaid.js (`usecase-beta`, [documentation officielle](https://mermaid.js.org/syntax/usecase.html)), en lien avec le [Product Backlog](../../scrum/product-backlog.md) et les [Personas](../analyse/personas.md).
+Ce document modélise les frontières du **Blog des Lauréats** et ses cas d'utilisation cumulés jusqu'au **Sprint 3** en syntaxe Mermaid.js (`usecase-beta`, [documentation officielle](https://mermaid.js.org/syntax/usecase.html)), en lien avec le [Product Backlog](../../scrum/product-backlog-iteration-1.md) et les [Personas](../analyse/personas.md).
 
 ## 1. Diagramme de Contexte Système
 

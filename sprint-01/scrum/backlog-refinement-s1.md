@@ -1,6 +1,6 @@
 # Affinement du Backlog : Préparation du Sprint 2
 
-Ce document prépare les User Stories du Sprint 2 à partir du [Product Backlog](./product-backlog.md).
+Ce document prépare les User Stories du Sprint 2 à partir du [Product Backlog](./product-backlog-iteration-1.md).
 
 ## 1. Objectif du Sprint 2 Visé
 Dynamiser la page d'accueil avec un carrousel des derniers articles, ajouter le filtrage par catégorie et fournir le CRUD complet des catégories.

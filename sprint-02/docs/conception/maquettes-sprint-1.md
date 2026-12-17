@@ -5,7 +5,7 @@
 La maquette interactive de la page d'accueil utilise **HTML5 et CSS**. C'est un prototype autonome testable dans un navigateur web.
 
 - **Accès direct au prototype interactif :**
-  👉 [Consulter la Maquette HTML & CSS (docs/conception/maquettes/index.html)](./maquettes/index.html)
+  👉 [Consulter la Maquette HTML & CSS (docs/conception/maquettes/index.html)](./maquettes-iteration-1/index.html)
 - **Stack de la Maquette :**
   - Balisage : HTML5 sémantique.
   - Styles : Classes officielles Tailwind CSS.
@@ -87,7 +87,7 @@ La page d'accueil est découpée en 6 zones fonctionnelles coordonnées :
 
 ## 4. Protocole de Test Utilisateur pour la Sprint Review 0
 
-Pour la démonstration contradictoire lors de la Sprint Review 0, le protocole suivant est appliqué sur le fichier [maquettes/index.html](./maquettes/index.html) :
+Pour la démonstration contradictoire lors de la Sprint Review 0, le protocole suivant est appliqué sur le fichier [maquettes/index.html](./maquettes-iteration-1/index.html) :
 
 1. **Test 1 — Navigation et Découverte :**
    - Ouvrir `docs/conception/maquettes/index.html` dans Chrome ou Edge.

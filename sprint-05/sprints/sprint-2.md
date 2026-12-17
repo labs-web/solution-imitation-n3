@@ -23,7 +23,7 @@ Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiqueme
   - **Travail :** Relire `scrum/product-backlog-iteration-1.md` et `scrum/backlog-refinement-s2.md`, rédiger `sprints/sprint-2.md` et publier les 7 Issues du Sprint 2.
   - **Commit :** `docs(scrum): planifier sprint 2 et publier les issues US-02 et US-03 (Closes #1)`
 - **Issue #2 — Itération 2 Design Thinking : User Flow, UI Kit, Maquettes HTML et Test Prototype (`T.311.131`, `T.311.132`, `T.311.133`) :**
-  - **Travail :** Spécifier `design-thinking/maquettes-sprint-2.md`, prototyper `sprint-2-accueil.html` et `admin/categories.html`, et tester la maquette S2 avec les utilisateurs (`design-thinking/test-prototype-sprint-2.md`).
+  - **Travail :** Spécifier `docs/conception/maquettes-sprint-2.md`, prototyper `docs/conception/maquettes-iteration-2/sprint-2-accueil.html` et `docs/conception/maquettes-iteration-2/admin/categories.html`, et tester la maquette S2 avec les utilisateurs (`docs/design-thinking/test-prototype-sprint-2.md`).
   - **Commit :** `docs(design): concevoir et tester les maquettes HTML du sprint 2 (Closes #2)`
 - **Issue #3 — Modélisation UML Itération 2 : Cas d'Utilisation par Acteur, Périmètre S2 et Diagramme de Classes (`T.311.221`, `T.311.222`, `T.311.223`) :**
   - **Travail :** Mettre à jour `uml-usecases-visiteur-iteration-2.md`, `uml-usecases-admin-iteration-2.md`, `uml-usecases-sprint-2-iteration-2.md` et `uml-classes-iteration-2.md`.
@@ -38,7 +38,7 @@ Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiqueme
   - **Travail :** Configurer `.env.testing` sur `blog_laureats_s2_test` et valider `CategoryServiceTest`, `ArticleServiceTest`, `HomeFilteringTest` et `AdminCategoryCrudTest` (`27 passed`, `72 assertions`).
   - **Commit :** `test(phpunit): valider services, filtrage accueil et CRUD categories (Closes #6)`
 - **Issue #7 — Contrôle DoD, Sprint Review 2 (test application), Refinement S3 et Rétrospective 2 (`T.352.161`, `T.352.162`, `T.352.163`) :**
-  - **Travail :** Vérifier la DoD (`docs/qualite/rapport-dod-sprint-2.md`), animer la Sprint Review 2 avec test de l'application (`sprints/pv-review-2.md`, `design-thinking/test-utilisateur-sprint-2.md`), préparer `scrum/backlog-refinement-s3.md` et animer `sprints/retrospective-2.md`.
+  - **Travail :** Vérifier la DoD (`docs/qualite/rapport-dod-sprint-2.md`), animer la Sprint Review 2 avec test de l'application (`sprints/pv-review-2.md`, `docs/design-thinking/test-utilisateur-sprint-2.md`), préparer `scrum/backlog-refinement-s3.md` et animer `sprints/retrospective-2.md`.
   - **Commit :** `docs(scrum): verifier DoD, animer review 2, raffiner sprint 3 et cloturer sprint 2 (Closes #7)`
 
 ## 4. Definition of Done (DoD) du Sprint 2

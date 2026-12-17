@@ -19,9 +19,11 @@ Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des 
   - [UI Kit Tailwind CSS & Preline UI](./conception/ui-kit.md)
   - [User Flow de la page d'accueil](./conception/user-flow.md)
   - [Spécification de la maquette Sprint 1](./conception/maquettes-sprint-1.md)
-  - [Maquette HTML interactive](./conception/maquettes/index.html)
+  - [Maquette HTML interactive](./conception/maquettes-iteration-1/index.html)
   - [UML Classes statique (Itération 1)](./conception/uml-classes-iteration-1.md) et [Itération 2](./conception/uml-classes-iteration-2.md)
-  - [Spécification UX & Maquettes Sprint 2](./conception/maquettes-sprint-2.md)
+  - [Spécification UX & Maquettes Sprint 2](./conception/maquettes-sprint-2.md) ([Accueil](./conception/maquettes-iteration-2/sprint-2-accueil.html), [Admin Catégories](./conception/maquettes-iteration-2/admin/categories.html))
+- **Tests Design Thinking :**
+  - [Test Prototype Sprint 2](./design-thinking/test-prototype-sprint-2.md)
 - **Architecture Logicielle :**
   - [ADR-01 : Architecture MVC + Couche Service](./architecture/adr-01-consultation-article.md) *(inchangée au Sprint 2)*
 - **Qualité & DoD :**

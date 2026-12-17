@@ -11,8 +11,8 @@
 - **Parcours 2 — Middleware `active.profile` :** Redirection automatique de `nouveau@solicode.ma` vers `/profile` avec message explicatif.
 - **Parcours 3 — Statistiques & Temps de lecture :** Incrément de `views_count` à chaque visite `/articles/{id}` et cartes stats sur `/dashboard/articles`.
 - **Tests utilisateurs Design Thinking :**
-  - **Résultat Sprint 4 :** Voir [test-utilisateur-sprint-4.md](../design-thinking/test-utilisateur-sprint-4.md) — validé.
-  - **Prototype Sprint 5 :** Voir [test-prototype-sprint-5.md](../design-thinking/test-prototype-sprint-5.md) — [maquettes-sprint-5.md](../docs/conception/maquettes-sprint-5.md) validé avec ajustements.
+  - **Résultat Sprint 4 :** Voir [test-utilisateur-sprint-4.md](../docs/design-thinking/test-utilisateur-sprint-4.md) — validé.
+  - **Prototype Sprint 5 :** Voir [test-prototype-sprint-5.md](../docs/design-thinking/test-prototype-sprint-5.md) — [maquettes-sprint-5.md](../docs/conception/maquettes-sprint-5.md) validé avec ajustements.
 
 ## 3. Audit de Conformité à la Definition of Done (DoD)
 - **Rapport DoD :** Voir [rapport-dod-sprint-4.md](../docs/qualite/rapport-dod-sprint-4.md) — tous les critères validés.

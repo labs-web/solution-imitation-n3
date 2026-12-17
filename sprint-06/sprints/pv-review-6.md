@@ -9,7 +9,7 @@
 - **Parcours 1 — RBAC Natif & Page `403` :** Accès `200` pour `admin`/`moderator` sur `/admin/categories`, `/api/v1/admin/categories` et `/admin/moderation`, et refus `403` clair pour `laureate`/`student`.
 - **Parcours 2 — Gestion `/admin/users` :** Attribution de rôle par `karim@solicode.ma` avec blocage d'auto-rétrogradation.
 - **Parcours 3 — Partage (`US-12`) :** Liens LinkedIn et X vérifiés sur `articles/show.blade.php`.
-- **Tests Utilisateurs (SUS `92/100`) :** Voir [test-utilisateur-sprint-6.md](../design-thinking/test-utilisateur-sprint-6.md).
+- **Tests Utilisateurs (SUS `92/100`) :** Voir [test-utilisateur-sprint-6.md](../docs/design-thinking/test-utilisateur-sprint-6.md).
 
 ## 3. Audit de Conformité à la Definition of Done (DoD)
 - **Rapport DoD :** Voir [rapport-dod-sprint-6.md](../docs/qualite/rapport-dod-sprint-6.md) — tous les critères validés.

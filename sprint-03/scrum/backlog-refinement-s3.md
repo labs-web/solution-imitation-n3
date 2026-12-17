@@ -1,6 +1,6 @@
 # Affinement du Backlog : Préparation du Sprint 3
 
-Ce document prépare les User Stories candidates du **Sprint 3** à partir du [Product Backlog](./product-backlog.md).
+Ce document prépare les User Stories candidates du **Sprint 3** à partir du [Product Backlog](./product-backlog-iteration-1.md).
 
 ## 1. Objectif du Sprint 3 Visé
 Permettre aux lauréats de s'authentifier, de gérer leur profil, de rédiger des articles avec tags (Many-to-Many) sous protection `ArticlePolicy`, et d'ouvrir l'annuaire public des lauréats.

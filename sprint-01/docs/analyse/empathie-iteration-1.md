@@ -1,6 +1,6 @@
 # Carte d'Empathie : Blog des Lauréats
 
-Cette carte synthétise nos entretiens terrain par profil (4 apprenants, 4 lauréats, 2 formateurs) avant les [Fiches Personas](./personas.md).
+Cette carte synthétise nos entretiens terrain par profil (4 apprenants, 4 lauréats, 2 formateurs) avant les [Fiches Personas](./personas-iteration-1.md).
 
 ## 1. Carte d'Empathie : Youssef (Apprenant)
 - **Ce qu'il Dit :**

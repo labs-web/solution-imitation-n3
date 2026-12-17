@@ -1,6 +1,6 @@
 # Fiches Personas : Blog des Lauréats
 
-Ces fiches traduisent la [Carte d'Empathie](./empathie.md) en trois profils types pour l'application.
+Ces fiches traduisent la [Carte d'Empathie](./empathie-iteration-1.md) en trois profils types pour l'application.
 
 ## 1. Persona Primaire 1 : Youssef (Apprenant)
 - **Identité & Citation :** Youssef Alami, 21 ans, apprenant en 2e année Développement Web à Solicode Tanger.

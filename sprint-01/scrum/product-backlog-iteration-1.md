@@ -1,7 +1,7 @@
 # Product Backlog : Blog des Lauréats
 
 ## 1. Règles de Gestion du Backlog
-Le backlog s'appuie sur [la Vision Produit](../docs/produit/vision-produit.md) et [les Personas](../docs/analyse/personas.md).
+Le backlog s'appuie sur [la Vision Produit](../docs/produit/vision-produit-iteration-1.md) et [les Personas](../docs/analyse/personas-iteration-1.md).
 - **Format US :** "En tant que [Persona], je souhaite [Action] afin de [Bénéfice]".
 - **Critères INVEST :** Indépendante, Négociable, Valeur, Estimable (Fibonacci), Petite, Testable.
 - **Priorisation MoSCoW :** Must Have, Should Have, Could Have, Won't Have.

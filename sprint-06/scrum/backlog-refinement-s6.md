@@ -1,6 +1,6 @@
 # Affinement du Backlog : Préparation du Sprint 6
 
-Ce document prépare la User Story finale d'administration du **Sprint 6** à partir du [Product Backlog](./product-backlog.md).
+Ce document prépare la User Story finale d'administration du **Sprint 6** à partir du [Product Backlog](./product-backlog-iteration-6.md).
 
 ## 1. Objectif du Sprint 6 Visé
 Sécuriser l'ensemble des espaces d'administration et de modération avec un **RBAC 100 % Laravel natif** (Enum `UserRole`, `Gate` et middleware `role` pour `admin`, `moderator`, `laureate`, `student`) en discipline TDD stricte (`403` vs `200`).

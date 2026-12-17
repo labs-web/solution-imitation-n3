@@ -1,6 +1,6 @@
 # Affinement du Backlog : Préparation du Sprint 4
 
-Ce document prépare les User Stories du **Sprint 4** à partir du [Product Backlog](./product-backlog.md).
+Ce document prépare les User Stories du **Sprint 4** à partir du [Product Backlog](./product-backlog-iteration-1.md).
 
 ## 1. Objectif du Sprint 4 Visé
 Remplacer la publication directe (`is_published`) par une **machine à états éditoriale** (`draft -> review -> published -> archived`), ajouter un middleware HTTP et enrichir les statistiques de vues de l'auteur.

@@ -22,7 +22,7 @@
 - **T4.4 — Vues Blade Statistiques & Modération (6h) :** Cartes stats + boutons d'état sur `/dashboard/articles`, file `/admin/moderation` et vues sur `/articles/{id}`.
 - **T4.5 — Suite TDD PHPUnit (6h) :** `ArticleStateServiceTest`, `ModerationWorkflowTest`, `ArticleViewsAndReadingTimeTest`.
 - **T4.6 — Piste Discovery S5 (4h) :** `backlog-refinement-s5.md`, `maquettes-sprint-5.md` et prototypes HTML S5.
-- **T4.7 — DoD, Design Thinking, Review 4 & Rétro 4 (4h) :** `rapport-dod-sprint-4.md`, `design-thinking/test-*.md`, `pv-review-4.md`, `retrospective-4.md`.
+- **T4.7 — DoD, Design Thinking, Review 4 & Rétro 4 (4h) :** `rapport-dod-sprint-4.md`, `docs/design-thinking/test-*.md`, `pv-review-4.md`, `retrospective-4.md`.
 
 ## 4. Definition of Done (DoD) du Sprint 4
 - Toute transition interdite dans `ArticleStateService` lève `\DomainException`.

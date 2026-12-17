@@ -23,7 +23,7 @@
 - **T3.5 — Vues Blade Preline UI (8h) :** Auth, profil, annuaire `/laureats`, espace `/dashboard/articles` et tags sur `/` et `/articles/{id}`.
 - **T3.6 — Suite TDD PHPUnit (6h) :** `UserServiceTest`, `ArticleServiceTest`, `AuthAndProfileTest`, `LaureateDirectoryTest`, `ArticleAuthorCrudTest`, `AdminCategoryCrudTest`.
 - **T3.7 — Piste Discovery S4 (4h) :** `backlog-refinement-s4.md`, `maquettes-sprint-4.md` et prototypes HTML S4.
-- **T3.8 — DoD, Design Thinking, Review 3 & Rétro 3 (4h) :** `rapport-dod-sprint-3.md`, `design-thinking/test-*.md`, `pv-review-3.md`, `retrospective-3.md`.
+- **T3.8 — DoD, Design Thinking, Review 3 & Rétro 3 (4h) :** `rapport-dod-sprint-3.md`, `docs/design-thinking/test-*.md`, `pv-review-3.md`, `retrospective-3.md`.
 
 ## 4. Definition of Done (DoD) du Sprint 3
 - Zéro requête Eloquent dans les contrôleurs ; validation 100% via `FormRequest`.

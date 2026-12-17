@@ -21,7 +21,7 @@
 - **T5.4 — Architecture JS Alpine.js & Vues Blade (6h) :** `articleApiService.js`, `articleSearch.js`, `app.js`, `home.blade.php`, `dashboard/tokens/index.blade.php`.
 - **T5.5 — Suite TDD PHPUnit API & Tokens (6h) :** `TokenServiceTest`, `ArticleApiTest`, `SanctumTokenApiTest`, `DashboardTokensTest`.
 - **T5.6 — Piste Discovery S6 Spatie RBAC (4h) :** `backlog-refinement-s6.md`, `maquettes-sprint-6.md` et `admin/rbac-utilisateurs.html`.
-- **T5.7 — DoD, SUS Design Thinking, Review 5 & Rétro 5 (4h) :** `rapport-dod-sprint-5.md`, `design-thinking/test-*.md`, `pv-review-5.md`, `retrospective-5.md`.
+- **T5.7 — DoD, SUS Design Thinking, Review 5 & Rétro 5 (4h) :** `rapport-dod-sprint-5.md`, `docs/design-thinking/test-*.md`, `pv-review-5.md`, `retrospective-5.md`.
 
 ## 4. Definition of Done (DoD) du Sprint 5
 - Aucun champ sensible (`email`, `password`, `remember_token`) exposé sur `/api/v1/articles`.

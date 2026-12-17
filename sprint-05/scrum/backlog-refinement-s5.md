@@ -1,6 +1,6 @@
 # Affinement du Backlog : Préparation du Sprint 5
 
-Ce document prépare les User Stories du **Sprint 5** à partir du [Product Backlog](./product-backlog.md).
+Ce document prépare les User Stories du **Sprint 5** à partir du [Product Backlog](./product-backlog-iteration-1.md).
 
 ## 1. Objectif du Sprint 5 Visé
 Exposer une **API RESTful JSON (`/api/v1/*`)** sécurisée par **Laravel Sanctum** et `ArticleResource`, et brancher une recherche et un filtrage **SPA Alpine.js** sans rechargement sur la page d'accueil.

@@ -1,6 +1,6 @@
 # Affinement du Backlog : Préparation du Sprint 2
 
-Ce document prépare les User Stories du Sprint 2 à partir du [Product Backlog](./product-backlog.md).
+Ce document prépare les User Stories du Sprint 2 à partir du [Product Backlog](./product-backlog-iteration-1.md).
 
 ## 1. Objectif du Sprint 2 Visé
 Dynamiser la page d'accueil avec un carrousel des derniers articles, ajouter le filtrage par catégorie et fournir le CRUD complet des catégories.
@@ -29,7 +29,7 @@ Dynamiser la page d'accueil avec un carrousel des derniers articles, ajouter le 
   - La liste admin affiche le nom, le `slug`, la couleur et le compteur d'articles associés.
   - Le CRUD génère automatiquement un `slug` unique et valide le nom et la couleur via `FormRequest`.
   - La suppression d'une catégorie liée à des articles est bloquée (`restrictOnDelete` + alerte explicative).
-- **Prérequis :** Schéma `categories` et maquette [admin/categories.html](../docs/conception/maquettes/admin/categories.html).
+- **Prérequis :** Schéma `categories` et maquette [admin/categories.html](../docs/conception/maquettes-iteration-2/admin/categories.html).
 
 ## 3. Checklist Definition of Ready (DoR)
 - Critères d'acceptation testables rédigés et estimations validées.

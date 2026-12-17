@@ -11,7 +11,7 @@
 - **Parcours 2 — Détail d'article (`/articles/{id}`) :** Affichage complet avec auteur, date, temps de lecture et retour vers l'accueil.
 - **Parcours 3 — Résilience 404 :** L'accès à un identifiant inexistant ou à l'article brouillon retourne la page `errors/404.blade.php` (HTTP 404).
 - **Test utilisateur de l'incrément Sprint 1 :**
-  - **Résultat Sprint 1 :** Voir [test-utilisateur-sprint-1.md](../design-thinking/test-utilisateur-sprint-1.md) — validé par les utilisateurs (besoin de filtre confirmé pour le Sprint 2).
+  - **Résultat Sprint 1 :** Voir [test-utilisateur-sprint-1.md](../docs/design-thinking/test-utilisateur-sprint-1.md) — validé par les utilisateurs (besoin de filtre confirmé pour le Sprint 2).
 
 ## 3. Audit de Conformité à la Definition of Done (DoD)
 - **Rapport DoD :** Voir [rapport-dod-sprint-1.md](../docs/qualite/rapport-dod-sprint-1.md) — tous les critères sont validés.

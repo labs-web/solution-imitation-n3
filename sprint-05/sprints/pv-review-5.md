@@ -11,8 +11,8 @@
 - **Parcours 2 — CRUD Catégories SPA (`/admin/categories` et `/api/v1/admin/categories`) :** Création, édition en ligne et suppression AJAX via Sanctum Stateful (`statefulApi()` + CSRF), avec blocage métier HTTP 422 si des articles sont liés.
 - **Parcours 3 — API RESTful & Sanctum (`/api/v1/*` et `/dashboard/tokens`) :** Création et révocation de jeton Bearer, appel `201`/`200`/`401`/`404`/`422` et masquage des emails auteurs.
 - **Tests utilisateurs Design Thinking & SUS :**
-  - **Résultat Sprint 5 (SUS `90/100`) :** Voir [test-utilisateur-sprint-5.md](../design-thinking/test-utilisateur-sprint-5.md) — validé.
-  - **Prototype Sprint 6 :** Voir [test-prototype-sprint-6.md](../design-thinking/test-prototype-sprint-6.md) — [maquettes-sprint-6.md](../docs/conception/maquettes-sprint-6.md) validé avec ajustements.
+  - **Résultat Sprint 5 (SUS `90/100`) :** Voir [test-utilisateur-sprint-5.md](../docs/design-thinking/test-utilisateur-sprint-5.md) — validé.
+  - **Prototype Sprint 6 :** Voir [test-prototype-sprint-6.md](../docs/design-thinking/test-prototype-sprint-6.md) — [maquettes-sprint-6.md](../docs/conception/maquettes-sprint-6.md) validé avec ajustements.
 
 ## 3. Audit de Conformité à la Definition of Done (DoD)
 - **Rapport DoD :** Voir [rapport-dod-sprint-5.md](../docs/qualite/rapport-dod-sprint-5.md) — tous les critères validés.

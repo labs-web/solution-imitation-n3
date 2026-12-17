@@ -14,7 +14,7 @@
 - **Ce qui a ralenti ou posé problème :**
   - Les maquettes HTML du Sprint 2 n'avaient pas été générées dès le Sprint 1 Discovery, ce qui a demandé un rattrapage au début du Sprint 2.
 - **Ce qu'on a appris :**
-  - Toujours fournir les prototypes HTML interactifs (public et admin) dans `docs/conception/maquettes/` dès la phase Discovery du sprint précédent.
+  - Toujours fournir les prototypes HTML interactifs (public et admin) dans `docs/conception/maquettes-iteration-2/` dès la phase Discovery du sprint précédent.
   - Préfixer clairement les routes d'administration (`/admin/*`) facilite la future protection RBAC.
 - **Opportunités d'amélioration :**
   - Protéger `/admin/categories` avec le middleware `auth` dès l'arrivée de l'authentification au Sprint 3.

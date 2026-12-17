@@ -7,7 +7,7 @@
 - **Sprint Goal rappelé :** Valider le cadrage, la stack Laravel 13 / MySQL, le Hello World Laravel 13, le backlog MoSCoW, l'UI Kit et la maquette d'accueil.
 
 ## 2. Démonstration & Tests d'Utilisabilité de la Maquette
-La démonstration porte sur le prototype [maquettes/index.html](../docs/conception/maquettes/index.html) selon le protocole de [maquettes-sprint-1.md](../docs/conception/maquettes-sprint-1.md) :
+La démonstration porte sur le prototype [maquettes/index.html](../docs/conception/maquettes-iteration-1/index.html) selon le protocole de [maquettes-sprint-1.md](../docs/conception/maquettes-sprint-1.md) :
 - **Scénario 1 — Navigation et Hero Section :** Affichage immédiat de la proposition de valeur et des compteurs communauté (succès 100%).
 - **Scénario 2 — Filtrage réactif par catégorie :** Clic sur les catégories et *Tous* sans rechargement de page (succès 100%).
 - **Scénario 3 — Recherche textuelle :** Saisie de mots-clés dans la barre d'en-tête filtrant instantanément les cartes (succès 100%).

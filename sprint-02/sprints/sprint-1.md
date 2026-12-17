@@ -50,7 +50,7 @@ Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiqueme
   - **Travail :** Configurer `RefreshDatabase` sur la base de test et écrire `ArticleServiceTest` et `ArticleConsultationTest`.
   - **Commit :** `test(phpunit): ajouter tests unitaires et feature pour US-01 (Closes #7)`
 - **Issue #8 — Contrôle DoD, Sprint Review 1 (test application), Refinement S2 et Rétrospective 1 (`T.352.141`, `T.352.142`, `T.352.143`) :**
-  - **Travail :** Vérifier la DoD (`docs/qualite/rapport-dod-sprint-1.md`), animer la Sprint Review 1 avec test de l'application par les utilisateurs (`sprints/pv-review-1.md`, `design-thinking/test-utilisateur-sprint-1.md`), préparer `scrum/backlog-refinement-s2.md` et animer `sprints/retrospective-1.md`.
+  - **Travail :** Vérifier la DoD (`docs/qualite/rapport-dod-sprint-1.md`), animer la Sprint Review 1 avec test de l'application par les utilisateurs (`sprints/pv-review-1.md`, `docs/design-thinking/test-utilisateur-sprint-1.md`), préparer `scrum/backlog-refinement-s2.md` et animer `sprints/retrospective-1.md`.
   - **Commit :** `docs(scrum): verifier DoD, animer review 1, raffiner sprint 2 et cloturer sprint 1 (Closes #8)`
 
 ## 4. Productions attendues
