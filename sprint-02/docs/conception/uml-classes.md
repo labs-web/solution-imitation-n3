@@ -1,8 +1,8 @@
-# Modélisation UML : Diagramme de Classes Statique — Itération 2 (Sprint 2)
+# Modélisation — Phase Conception : Diagramme de Classes Statique (Itération 2)
 
-- **Itération :** Itération 2 (Sprint 2)
-- **Itération précédente (Sprint 1) :** Modélisation de l'entité statique `Article` (`id`, `title`, `slug`, `excerpt`, `content`, `author_name`, `reading_time`, `is_published`, `published_at`).
-- **Incrément Sprint 2 :** Ajout de l'entité `Category` et de la relation `1` à `0..*` vers `Article`, en lien avec [l'ADR-01](../architecture/adr-01-consultation-article.md). *(Les échanges dynamiques des services `ArticleService` / `CategoryService` relèvent du diagramme de séquence.)*
+- **Itération du diagramme :** Itération 2 *(évolue au Sprint 2)*.
+- **Itération précédente (Itération 1) :** Modélisation de l'entité statique `Article` (`id`, `title`, `slug`, `excerpt`, `content`, `author_name`, `reading_time`, `is_published`, `published_at`).
+- **Incrément :** Ajout de l'entité `Category` et de la relation `1` à `0..*` vers `Article`, en lien avec [l'ADR-01](../architecture/adr-01-consultation-article.md). *(Les échanges dynamiques des composants relèvent du diagramme de séquence.)*
 
 ## 1. Diagramme de Classes Statique (Itération 2)
 
