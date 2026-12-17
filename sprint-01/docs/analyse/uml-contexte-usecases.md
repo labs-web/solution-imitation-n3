@@ -1,9 +1,11 @@
-# Modélisation — Phase Analyse : Contexte & Cas d'Utilisation (Sprint 1)
+# Modélisation — Phase Analyse : Contexte & Cas d'Utilisation
 
-Ce document applique la **modélisation itérative et incrémentale** (avec le langage UML en syntaxe Mermaid.js) à partir du [Product Backlog](../../scrum/product-backlog.md) et des [Personas](../analyse/personas.md).
+Ce document applique la **modélisation itérative et incrémentale** en phase **Analyse** à partir du [Product Backlog](../../scrum/product-backlog.md) et des [Personas](./personas.md). Les itérations déjà créées sont conservées pour garder l'historique complet.
 
-## 1. Diagramme de Contexte Système — Itération 1
-- **Itération du diagramme :** Itération 1 *(réalisée au Sprint 1 ; ce diagramme évoluera vers une Itération 2 uniquement si un nouvel acteur externe apparaît dans un sprint futur)*.
+## 1. Diagramme de Contexte Système
+
+### Itération 1
+- **Contexte :** Première délimitation du système à partir des personas du Sprint 0 (`Youssef`, `Sara`, `Karim`). *(Évoluera en Itération 2 uniquement si un nouvel acteur externe apparaît.)*
 
 ```mermaid
 usecase-beta
@@ -20,7 +22,7 @@ Moderateur -- Modère les articles et catégories -- Blog
 ## 2. Diagrammes de Cas d'Utilisation par Acteur
 
 ### Acteur `Visiteur` — Itération 1
-- **Itération précédente :** Aucune *(première modélisation des actions du `Visiteur` pour les besoins du Sprint 1)*.
+- **Itération précédente :** Aucune *(première modélisation des actions du `Visiteur`)*.
 
 ```mermaid
 usecase-beta
@@ -36,7 +38,9 @@ Visiteur -- UC1_2
 UC1_2 ..> : extend UC1_1
 ```
 
-## 3. Diagramme de Cas d'Utilisation du Sprint 1
+## 3. Diagrammes de Cas d'Utilisation par Sprint
+
+### Sprint 1 (Itération 1)
 - **Périmètre actif :** Fonctionnalités à développer dans le **Sprint 1** (consultation publique des articles sur `/` et `/articles/{id}`).
 
 ```mermaid

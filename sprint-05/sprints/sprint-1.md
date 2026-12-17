@@ -16,7 +16,7 @@
     - Un identifiant inexistant ou non publié retourne une erreur HTTP 404 claire.
 
 ## 3. Découpage en Tâches Techniques (Granularité <= 8h)
-- **T1.1 — Modélisation UML Contexte & Cas d'Utilisation (3h) :** Rédiger `docs/conception/uml-contexte-usecases.md`.
+- **T1.1 — Modélisation UML Contexte & Cas d'Utilisation (3h) :** Rédiger `docs/analyse/uml-contexte-usecases.md`.
 - **T1.2 — Architecture en couches & ADR-01 (4h) :** Rédiger `docs/architecture/architecture-initiale.md` et `adr-01-consultation-article.md`.
 - **T1.3 — Migration MySQL, Modèle Article & Seeder (4h) :** Créer table `articles`, modèle `Article`, factory et seeder (6 articles).
 - **T1.4 — Couche Service Métier (`ArticleService`) (4h) :** Implémenter `ArticleService` communiquant directement avec le modèle `Article` (injection dans les contrôleurs).

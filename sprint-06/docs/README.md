@@ -7,14 +7,13 @@ Ce dossier regroupe l'ensemble des livrables d'ingénierie logicielle du projet 
   - [Note de cadrage (In-Scope / Out-of-Scope)](./cadrage/note-cadrage.md)
   - [Dossier de stack technique](./cadrage/stack-technique.md)
 - **Analyse & Produit :**
-  - [Carte d'empathie](./analyse/empathie.md) et [Fiches Personas](./analyse/personas.md)
+  - [Carte d'empathie](./analyse/empathie.md), [Fiches Personas](./analyse/personas.md) et [UML Contexte & Cas d'utilisation](./analyse/uml-contexte-usecases.md)
   - [Vision Produit et Point of View (POV)](./produit/vision-produit.md)
 - **Conception, UML & Prototypage :**
   - [UI Kit](./conception/ui-kit.md), [User Flow](./conception/user-flow.md) et [Maquettes Sprints 1 à 6](./conception/maquettes-sprint-6.md)
-  - [UML Contexte & Cas d'utilisation](./conception/uml-contexte-usecases.md) et [UML Classes](./conception/uml-classes.md)
+  - [UML Classes statique](./conception/uml-classes.md)
   - [UML États Articles](./conception/uml-etats-articles.md), [UML Séquences API](./conception/uml-sequences-api.md) et [UML RBAC Natif](./conception/uml-rbac-natif.md)
 - **Architecture Logicielle (`ADR-01` à `ADR-06`) :**
-  - [Architecture en couches et erDiagram](./architecture/architecture-initiale.md)
   - [ADR-01 Consultation](./architecture/adr-01-consultation-article.md), [ADR-02 Catégories](./architecture/adr-02-categories-filtrage.md), [ADR-03 Auth/Tags](./architecture/adr-03-auth-tags-policy.md)
   - [ADR-04 Workflow](./architecture/adr-04-machine-a-etats-middlewares.md), [ADR-05 API Sanctum & SPA](./architecture/adr-05-api-sanctum-spa.md), [ADR-06 RBAC Natif](./architecture/adr-06-rbac-natif-laravel.md)
 - **Qualité, DoD & Bilan Final :**
