@@ -5,6 +5,7 @@
 - **Projet :** Blog des Lauréats
 - **Sprint :** S1
 - **Titre :** Création de la Page d'Accueil sous Laravel
+- **Niveau d'encadrement :** Découvrir (Imiter) *(niveaux possibles : Découvrir (Imiter), Prototype (Adapter), Réalisation)*
 - **Durée prévue :** 10 jours ouvrés
 - **Date de début :**
 - **Date de fin :**
@@ -25,27 +26,35 @@ Le travail consiste à :
 
 ## 3. Travail à réaliser
 
-### 3.1. Planification (`T.351.231`)
+Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiquement par son **commit** dédié (`Closes #<numéro>`) pendant la réalisation de la session.
 
-- Planifier le Sprint 1 et découper `US-01` en tâches techniques (Conception, Base de données, Back-end, Front-end, Tests, Clôture).
-- Rédiger la fiche d'engagement `sprints/sprint-1.md`.
-- Publier les tâches dans les Issues GitHub du dépôt.
-
-### 3.2. Conception & Architecture (`T.311.212`, `T.312.112`)
-
-- Modéliser le diagramme de contexte et les cas d'utilisation du Blog pour `US-01`.
-- Rédiger la fiche d'architecture `ADR-01` (architecture 2 couches Contrôleur mince / Service et modèle de données).
-
-### 3.3. Base de données et Application Web (`T.321.122`, `T.321.132`)
-
-- Créer la migration `articles`, le modèle `Article`, la factory `ArticleFactory` et le seeder `ArticleSeeder` sous MySQL.
-- Développer `ArticleService`, les contrôleurs (`HomeController`, `ArticleController`) et les vues Blade (`home.blade.php`, `articles/show.blade.php`, `errors/404.blade.php`).
-
-### 3.4. Tests, Qualité & Clôture (`T.331.122`, `T.351.241`, `T.351.242`)
-
-- Écrire et exécuter les tests PHPUnit `ArticleServiceTest` et `ArticleConsultationTest`.
-- Contrôler la qualité et rédiger le rapport DoD du Sprint 1.
-- Clôturer le Sprint 1 : préparer le Discovery du Sprint 2, animer la Sprint Review et la Rétrospective.
+- **Issue #1 — Planifier le Sprint 1 et publier les Issues (`T.352.131`) :**
+  - **Travail :** Découper `US-01` en tâches techniques, rédiger `sprints/sprint-1.md` et créer les Issues GitHub du dépôt.
+  - **Commit :** `docs(scrum): planifier sprint 1 et publier les issues US-01 (Closes #1)`
+- **Issue #2 — Architecture 2 couches et ADR-01 (`T.312.111`, `T.312.112`) :**
+  - **Travail :** Décrire l'architecture initiale en 2 couches (`docs/architecture/architecture-initiale.md`) et rédiger la fiche `ADR-01` (`docs/architecture/adr-01-consultation-article.md`).
+  - **Commit :** `docs(architecture): documenter architecture 2 couches et ADR-01 (Closes #2)`
+- **Issue #3 — Modélisation UML Contexte et Cas d'utilisation (`T.311.211`, `T.311.212`) :**
+  - **Travail :** Modéliser le diagramme de contexte et les cas d'utilisation de `US-01` en Mermaid (`docs/conception/uml-contexte-usecases.md`).
+  - **Commit :** `docs(uml): modeliser contexte et cas d'utilisation US-01 (Closes #3)`
+- **Issue #4 — Base de données MySQL, Modèle, Factory et Seeder (`T.321.121`, `T.321.122`, `T.321.123`) :**
+  - **Travail :** Créer la migration `articles`, le modèle `Article`, `ArticleFactory` et `ArticleSeeder` sous MySQL.
+  - **Commit :** `feat(db): creer migration, modele Article, factory et seeder (Closes #4)`
+- **Issue #5 — Service métier `ArticleService` (`T.321.131`) :**
+  - **Travail :** Créer `ArticleService` pour isoler les requêtes Eloquent de listing et de consultation d'article publié.
+  - **Commit :** `feat(service): creer ArticleService pour lister et consulter les articles (Closes #5)`
+- **Issue #6 — Contrôleurs minces, Routes et Vues Blade (`T.321.132`, `T.321.133`, `T.321.134`) :**
+  - **Travail :** Développer `HomeController`, `ArticleController`, les routes nommées, le layout `app.blade.php`, `home.blade.php`, `articles/show.blade.php` et `errors/404.blade.php`.
+  - **Commit :** `feat(web): ajouter HomeController, ArticleController, vues Blade et 404 (Closes #6)`
+- **Issue #7 — Tests automatisés PHPUnit (`T.331.121`, `T.331.122`, `T.331.123`) :**
+  - **Travail :** Configurer `RefreshDatabase` sur la base de test et écrire `ArticleServiceTest` et `ArticleConsultationTest`.
+  - **Commit :** `test(phpunit): ajouter tests unitaires et feature pour US-01 (Closes #7)`
+- **Issue #8 — Tests d'utilisabilité et validation ergonomique (`T.311.131`, `T.311.132`) :**
+  - **Travail :** Réaliser la grille d'audit ergonomique (heuristiques de Nielsen) et exécuter le protocole de test d'utilisabilité (`docs/recette/tests-utilisabilite.md`).
+  - **Commit :** `docs(recette): realiser grille et tests d'utilisabilite sprint 1 (Closes #8)`
+- **Issue #9 — Contrôle DoD et clôture du Sprint 1 (`T.352.141`, `T.352.142`) :**
+  - **Travail :** Vérifier la DoD (`docs/qualite/rapport-dod-sprint-1.md`), préparer le Discovery du Sprint 2 (`scrum/backlog-refinement-s2.md`), animer la Sprint Review et la Rétrospective.
+  - **Commit :** `docs(scrum): verifier DoD, raffiner sprint 2 et cloturer sprint 1 (Closes #9)`
 
 ## 4. Productions attendues
 
