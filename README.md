@@ -17,12 +17,12 @@ Data-Hub officiel de la solution de référence du formateur pour le **Palier N3
 ### Sprint 01 — Consultation Publique du Blog
 - **Fonctionnalités :** Page d'accueil affichant la liste paginée des articles publiés et page de détail d'un article (avec gestion de l'erreur 404).
 - **Stack technique :** + MySQL 8.0, Eloquent ORM, Preline UI.
-- **Architecture :** Architecture 2 couches découplées (Routes → Contrôleurs minces `HomeController`, `ArticleController` → Service métier `ArticleService` → Modèle Eloquent `Article`).
+- **Architecture :** Architecture **MVC + Couche Service** (Routes → Contrôleurs minces `HomeController`, `ArticleController` → Service métier `ArticleService` → Modèle Eloquent `Article` → Vues Blade).
 
 ### Sprint 02 — Classement par Catégories
 - **Fonctionnalités :** Navigation par catégories et filtrage dynamique des articles publiés selon leur catégorie.
 - **Stack technique :** Idem Sprint 01.
-- **Architecture :** Extension 2 couches (`CategoryService`, modèle `Category`, relation Eloquent `Article` ↔ `Category`).
+- **Architecture :** Extension **MVC + Couche Service** (`CategoryService`, modèle `Category`, relation Eloquent `Article` ↔ `Category`).
 
 ### Sprint 03 — Espace Lauréats & Étiquettes
 - **Fonctionnalités :** Inscription, connexion et profil des lauréats, publication/modification d'articles et association d'étiquettes (tags).

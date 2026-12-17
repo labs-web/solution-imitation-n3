@@ -31,9 +31,9 @@ Chaque bloc de travail correspond à une **Issue GitHub**, fermée automatiqueme
 - **Issue #1 — Planifier le Sprint 1 et publier les Issues (`T.352.131`) :**
   - **Travail :** Découper `US-01` en tâches techniques, rédiger `sprints/sprint-1.md` et créer les Issues GitHub du dépôt.
   - **Commit :** `docs(scrum): planifier sprint 1 et publier les issues US-01 (Closes #1)`
-- **Issue #2 — Architecture 2 couches et ADR-01 (`T.312.111`, `T.312.112`) :**
-  - **Travail :** Décrire l'architecture initiale en 2 couches (`docs/architecture/architecture-initiale.md`) et rédiger la fiche `ADR-01` (`docs/architecture/adr-01-consultation-article.md`).
-  - **Commit :** `docs(architecture): documenter architecture 2 couches et ADR-01 (Closes #2)`
+- **Issue #2 — Architecture MVC + Couche Service et ADR-01 (`T.312.111`, `T.312.112`) :**
+  - **Travail :** Comprendre les responsabilités et MVC, puis rédiger la fiche `ADR-01` (`docs/architecture/adr-01-consultation-article.md`) justifiant l'architecture **MVC + Couche Service**.
+  - **Commit :** `docs(architecture): documenter architecture MVC + Service et ADR-01 (Closes #2)`
 - **Issue #3 — Modélisation UML Contexte et Cas d'utilisation (`T.311.211`, `T.311.212`) :**
   - **Travail :** Modéliser le diagramme de contexte et les cas d'utilisation de `US-01` en Mermaid (`docs/conception/uml-contexte-usecases.md`).
   - **Commit :** `docs(uml): modeliser contexte et cas d'utilisation US-01 (Closes #3)`
